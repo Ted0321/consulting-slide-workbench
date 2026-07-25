@@ -10,6 +10,8 @@ The bundled JavaScript implementation uses `@oai/artifact-tool` to create native
 
 The repository does not distribute the module itself.
 
+In Codex Desktop, use workspace dependency discovery to obtain the bundled Node.js executable and Node modules directory, set `CODEX_NODE_MODULES` for the current process, and re-run the doctor before concluding that a port is required.
+
 ## Porting Track
 
 When the reference runtime is unavailable, preserve the public contract and replace only the renderer boundary.
@@ -42,4 +44,3 @@ If the round-trip was not performed, report `not performed`.
 | Other agent with explicit compatible module path | yes | possible | Windows desktop only |
 | Other agent without compatible module | yes | port required | depends on local environment |
 | Non-Windows | yes | possible | not available |
-

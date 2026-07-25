@@ -32,8 +32,23 @@ async function collectFiles(directory) {
   return files;
 }
 
-async function hashFile(filePath) {
-  return crypto.createHash("sha256").update(await fs.readFile(filePath)).digest("hex");
+export function canonicalManifestBytes(value) {
+  const bytes = Buffer.from(value);
+  if (bytes.includes(0)) return bytes;
+  try {
+    const text = new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+    return Buffer.from(text.replace(/\r\n?/gu, "\n"), "utf8");
+  } catch {
+    return bytes;
+  }
+}
+
+async function fingerprintFile(filePath) {
+  const bytes = canonicalManifestBytes(await fs.readFile(filePath));
+  return {
+    sha256: crypto.createHash("sha256").update(bytes).digest("hex"),
+    bytes: bytes.length,
+  };
 }
 
 export async function createPublicPackageManifest() {
@@ -42,10 +57,10 @@ export async function createPublicPackageManifest() {
     .sort((left, right) => left.localeCompare(right, "en"));
   const entries = [];
   for (const filePath of files) {
+    const fingerprint = await fingerprintFile(filePath);
     entries.push({
       path: path.relative(ROOT, filePath).replaceAll("\\", "/"),
-      sha256: await hashFile(filePath),
-      bytes: (await fs.stat(filePath)).size,
+      ...fingerprint,
     });
   }
   return {

@@ -53,6 +53,12 @@ PromptとSchemaはMarkdownとJSONを読めるAIで利用できます。現在の
 
 詳しくは[環境と互換性](docs/COMPATIBILITY.md)を参照してください。
 
+### CodexでArtifact Toolが見つからない場合
+
+Codex Desktopでは、Portingへ進む前に同梱ワークスペース依存関係を取得してください。`load_workspace_dependencies`または同等の機能が返したNode.js実行ファイルとNode modulesディレクトリを使い、現在のプロセスへ`CODEX_NODE_MODULES`を設定して`doctor.mjs`を再実行します。
+
+個人PCの絶対パスを推測・ハードコードしないでください。同梱ランタイムを明示してもArtifact Toolを利用できない場合だけ、Porting Trackへ進みます。詳しい探索順は[環境](docs/ENVIRONMENT.md)を参照してください。
+
 ## 手動クイックスタート
 
 Node.js 20以降を利用してください。
@@ -62,6 +68,8 @@ node scripts/doctor.mjs
 node scripts/setup.mjs --workspace ./local-workspace
 node scripts/smoke.mjs --workspace ./local-workspace
 ```
+
+`node scripts/update-public-package-manifest.mjs`は、WindowsとUnix系OSのcheckout改行差を正規化して検証します。正常な新規cloneで改行形式だけを理由に失敗することはありません。
 
 PowerPoint往復検査も要求する場合:
 

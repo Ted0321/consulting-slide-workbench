@@ -4,6 +4,11 @@
   "version": "0.1.0",
   "files": [
     {
+      "path": ".gitattributes",
+      "sha256": "8ad666685b65ed9ee433597f6055063b1497565c33b451780e98fade0b4f9777",
+      "bytes": 86
+    },
+    {
       "path": ".github/workflows/test.yml",
       "sha256": "8827eb8aa60c8481347d07dcc1116cb07fc1df1cf930a857a3164be361f29895",
       "bytes": 564
@@ -105,13 +110,13 @@
     },
     {
       "path": "docs/BUILD-YOUR-OWN.md",
-      "sha256": "69ed686c74f26b901bec36944aeeea9db4b767650e638f0016407e96ce1d9f6a",
-      "bytes": 1198
+      "sha256": "d3842c6f2c24fa4d07b8126a91e1e0d4934dbf1318209e4d5e4e89e4fc673ce4",
+      "bytes": 1711
     },
     {
       "path": "docs/COMPATIBILITY.md",
-      "sha256": "6eed13f48d881b41c567dd70ca1ebc89e27e57601cc01d38a67cdc8b0a204e84",
-      "bytes": 1690
+      "sha256": "02c7dd79f4554e27d69c7fb9cdea52f21b7a3525f9ed90d6b0b6bd1bc04ed964",
+      "bytes": 1927
     },
     {
       "path": "docs/CUSTOMIZATION.md",
@@ -120,8 +125,8 @@
     },
     {
       "path": "docs/ENVIRONMENT.md",
-      "sha256": "a0d6125dd0b0185aa24e6c5fbe1f9882fc07f9be89fe0ef6382483ac6f2c5e4d",
-      "bytes": 888
+      "sha256": "c40dbda7d9b6c6110ddfc9464069ea09dd9bd3b4c824175893ba84c8c5797ba9",
+      "bytes": 1442
     },
     {
       "path": "docs/QUALITY-GATES.md",
@@ -130,8 +135,8 @@
     },
     {
       "path": "docs/TROUBLESHOOTING.md",
-      "sha256": "9b603dadc70e1dbd17e2a4769908a79da2275754b7f3c8746a4aae55c79e69aa",
-      "bytes": 1248
+      "sha256": "862595a2d238b8279015ebfe37e705091a9352d1b7107ee79c6f59c642c143a4",
+      "bytes": 1534
     },
     {
       "path": "examples/create-evidence-verdict-fixture.mjs",
@@ -180,8 +185,8 @@
     },
     {
       "path": "IMPLEMENTATION_PROMPT.md",
-      "sha256": "a6a3a1e3ec36ebf515fe77744b2e0c88ec7c2e71c04fba58fc0b58e0f6ed39ad",
-      "bytes": 7673
+      "sha256": "a320bc19224a1699d206cd60f621c3c3d6a9a9d54a4d088c53c3343ee4ca9a66",
+      "bytes": 8149
     },
     {
       "path": "LICENSE",
@@ -200,8 +205,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "a2a6344e101eac24cac4b2a919bff87f7d613dd372bd3f23bae0904ad42c5e31",
-      "bytes": 7091
+      "sha256": "f62986a5e0ff00b5ec1dc6d0ce5d4d8fb777c513a2670b4e903652429f36ad3b",
+      "bytes": 7995
     },
     {
       "path": "references/adaptive-selection.md",
@@ -454,6 +459,11 @@
       "bytes": 3419
     },
     {
+      "path": "scripts/public-package-manifest.test.mjs",
+      "sha256": "cb98cea7df7b4e68c5b7efc3069bcf320582270f894de0d719cbebd7413eb509",
+      "bytes": 748
+    },
+    {
       "path": "scripts/public-scan.mjs",
       "sha256": "14b4c27410bde1dc849976108659203ce574ac9393ed669ca8031578293f2981",
       "bytes": 3005
@@ -540,8 +550,8 @@
     },
     {
       "path": "scripts/update-public-package-manifest.mjs",
-      "sha256": "1986cae448659a1701cfa76c587734f628a9290f463e4556c214604324ba91f5",
-      "bytes": 2562
+      "sha256": "02ca48de940a61c9dac1d9f0eb8c77c4ee81f390599c1dae0d4c10897ec9a7ae",
+      "bytes": 2959
     },
     {
       "path": "scripts/validate-blueprint.mjs",

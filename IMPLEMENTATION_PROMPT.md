@@ -49,7 +49,8 @@ Goldenの境界:
 
 4. 診断結果に従って進める
    - Reference Track: `@oai/artifact-tool`が利用できる場合。公開コードを変更せず、同梱Rendererで生成する
-   - Porting Track: Node.jsは利用できるがReference Trackを使えない場合。`docs/COMPATIBILITY.md`を基準に、必要なruntime探索またはrenderer adapterと検証方法を特定する
+   - Codex DesktopでArtifact Toolが見つからない場合: Portingへ進む前に`load_workspace_dependencies`または同等のワークスペース依存関係探索機能を使う。返されたNode.js実行ファイルを使用し、返されたNode modulesディレクトリを現在のプロセスの`CODEX_NODE_MODULES`へ設定して`doctor.mjs`を再実行する。個人PCのパスを推測・ハードコードしない
+   - Porting Track: 同梱または明示設定された互換moduleを再探索してもReference Trackを使えない場合。`docs/COMPATIBILITY.md`を基準に、必要なruntime探索またはrenderer adapterと検証方法を特定する
    - Blocked: Node.jsまたは安全な出力先を用意できない場合。無理に代替せず、阻害要因と必要作業を報告する
 5. 空の新規フォルダを指定し、所有マーカー付きの専用ワークスペースを作成する
 

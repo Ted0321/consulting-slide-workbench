@@ -24,7 +24,17 @@ The runtime searches for the PPTX module in this order:
 
 Do not hard-code a personal user directory. Use environment variables or the active runtime location.
 
+### Codex bundled runtime
+
+Codex Desktop can expose a bundled Node.js executable and Node modules directory through its workspace dependency discovery capability. Before choosing the Porting Track:
+
+1. call `load_workspace_dependencies` or the equivalent Codex capability
+2. use the returned Node.js executable
+3. set `CODEX_NODE_MODULES` to the returned Node modules directory for the current process
+4. run `scripts/doctor.mjs` again
+
+The returned paths are environment-specific. Do not copy a path from another machine or commit it to the repository.
+
 ## Output safety
 
 Use a new empty output directory. Existing arbitrary directories must not be adopted or deleted. Reusable pipeline directories require the ownership marker created by the bundled runtime.
-

@@ -10,6 +10,8 @@ Set one of:
 - `ARTIFACT_TOOL_MODULE`
 - `CODEX_NODE_MODULES`
 
+In Codex Desktop, first obtain the bundled Node.js and Node modules paths with `load_workspace_dependencies` or the equivalent workspace dependency discovery capability. Use those returned paths for the current process and run the doctor again. Do not guess a user-specific cache path.
+
 If no compatible module is available, use the Porting Track. Do not replace the editable PPTX with an image and call it equivalent.
 
 ## Noto Sans JP is unavailable
@@ -37,4 +39,3 @@ Inspect:
 5. custom renderer changes
 
 Do not weaken QA thresholds to hide a visual defect.
-

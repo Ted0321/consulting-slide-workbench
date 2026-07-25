@@ -17,6 +17,10 @@ node scripts/doctor.mjs
 
 Do not install dependencies automatically. First decide whether the Reference Track is available.
 
+If Codex reports that Artifact Tool is unavailable, do not select the Porting Track immediately. Ask Codex to load its bundled workspace dependencies (`load_workspace_dependencies` or the equivalent capability), use the returned Node.js executable, set `CODEX_NODE_MODULES` to the returned Node modules directory for the current process, and run the doctor again. Do not guess or hard-code a personal user path.
+
+Use the Porting Track only when no compatible bundled or explicitly configured module is available.
+
 ## 2. Create a local workspace
 
 Use a dedicated location:
@@ -52,4 +56,3 @@ Confirm:
 ## 5. Adapt
 
 Environment-specific changes belong at the runtime and adapter boundaries. Do not change Prompt, Schema, design tokens, text-fit rules, or QA thresholds at the same time.
-
