@@ -16,7 +16,7 @@
 - [ ] Generate at least one synthetic PPTX.
 - [ ] Run geometry and package QA.
 - [ ] Record PowerPoint round-trip as passed, failed, or not performed.
-- [ ] Confirm that no Skill files, private benchmarks, Golden Masters, or real-company data are present.
+- [ ] Confirm that no Skill files, private benchmarks, private Golden Masters, or real-company data are present. Synthetic Starter Golden assets may exist only under `benchmarks/` as optional post-generation QA.
 
 ## Article integration
 

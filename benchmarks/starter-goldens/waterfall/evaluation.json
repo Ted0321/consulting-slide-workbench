@@ -1,0 +1,62 @@
+{
+  "schema": "consulting-slide-starter-golden-evaluation/v1",
+  "id": "STARTER-03",
+  "case": "waterfall",
+  "generatedAt": "2026-07-25T05:15:40.534Z",
+  "sourceType": "synthetic-public",
+  "promptVersion": "prompt-a/v3.3",
+  "blueprintVersion": "consulting-slide-blueprint/v2",
+  "recipe": "evidence-bridge-with-drivers",
+  "layoutVariant": "stacked",
+  "artifactSummary": {
+    "slides": 1,
+    "nativeShapes": 65,
+    "images": 0,
+    "fonts": [
+      "Noto Sans JP"
+    ],
+    "offSlide": 0,
+    "negativeSize": 0,
+    "roundedRectangles": 0,
+    "lowBodyFont": 0,
+    "estimatedTextOverflow": 0
+  },
+  "automatedChecks": {
+    "geometryQa": {
+      "passed": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "structureDensity": {
+      "passed": true,
+      "score": 100
+    },
+    "qualityScore": {
+      "passed": true,
+      "actual": 95,
+      "target": 85
+    },
+    "powerPointRoundTrip": {
+      "status": "not-performed",
+      "reason": "not-requested-during-starter-golden-build"
+    }
+  },
+  "humanAssessment": {
+    "status": "approved",
+    "reviewedAt": "2026-07-25",
+    "notes": [
+      "期首4.2から期末5.2までの増減要因がウォーターフォールとして追跡できる。",
+      "3つの管理論点とチャート上の番号が対応している。",
+      "全面画像化せず、65個のネイティブ図形で構成されている。"
+    ]
+  },
+  "limitations": [
+    "PowerPoint往復検査は未実施であり、合格扱いではない。",
+    "意味の正しさは合成原文とBlueprintの対応を人が確認した結果である。"
+  ],
+  "sha256": {
+    "pptx": "95ea0c7d0cda8d586122d8bf634bfc3bfe64d68dfb36c84741a79327ef4291ca",
+    "png": "08dc01b4f350d68b3f0fbdd400345ac9a8568bb7f31a0d4b75287f7af581168e",
+    "layout": "2bd5054ee813261a97d6a3c9d9f535aea684622b72744a859508b7beba894bf9"
+  }
+}

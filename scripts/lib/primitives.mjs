@@ -208,7 +208,7 @@ export function addFixedFrame(slide, meta, deckLabel = "", options = {}) {
     y: 1000,
     w: 398,
     h: 25,
-    text: `PROMPT A v3.3 | BLUEPRINT ${blueprintVersion} | VERIFIED BUILD`,
+    text: `PROMPT A v3.3 | BLUEPRINT ${blueprintVersion} | NATIVE BUILD`,
     fontSize: 11,
     color: C.muted,
     align: "right",

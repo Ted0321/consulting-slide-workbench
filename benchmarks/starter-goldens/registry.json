@@ -1,0 +1,95 @@
+{
+  "schema": "consulting-slide-starter-golden-registry/v1",
+  "description": "Synthetic public baselines for regression wiring and structural retention checks.",
+  "usage": "optional-post-generation-qa",
+  "authoringAccess": "forbidden",
+  "comparisonPolicy": "any-applicable-baseline",
+  "retentionThresholds": {
+    "textCharacters": 0.82,
+    "nativeElements": 0.8
+  },
+  "entries": [
+    {
+      "id": "STARTER-01",
+      "case": "architecture",
+      "recipe": "layered-architecture-with-learning-loop",
+      "applicability": {
+        "recipes": [
+          "layered-architecture-with-learning-loop"
+        ]
+      },
+      "source": "architecture/source.md",
+      "blueprint": "../../examples/synthetic-architecture.blueprint.json",
+      "pptx": "architecture/starter-architecture.pptx",
+      "preview": "architecture/slide-01.png",
+      "layout": "architecture/slide-01.layout.json",
+      "candidateLayout": "architecture/slide-01.layout.json",
+      "evaluation": "architecture/evaluation.json",
+      "minimums": {
+        "bodyTextCharacters": 280,
+        "nativeElements": 25
+      },
+      "requiredObjectPrefixes": [
+        "compound-value-",
+        "compound-input-",
+        "compound-core",
+        "compound-foundation-",
+        "compound-loop-"
+      ]
+    },
+    {
+      "id": "STARTER-02",
+      "case": "process",
+      "recipe": "process-flow-with-governance",
+      "applicability": {
+        "recipes": [
+          "process-flow-with-governance"
+        ]
+      },
+      "source": "process/source.md",
+      "blueprint": "../../examples/synthetic-process.blueprint.json",
+      "pptx": "process/starter-process.pptx",
+      "preview": "process/slide-01.png",
+      "layout": "process/slide-01.layout.json",
+      "candidateLayout": "process/slide-01.layout.json",
+      "evaluation": "process/evaluation.json",
+      "minimums": {
+        "bodyTextCharacters": 220,
+        "nativeElements": 25
+      },
+      "requiredObjectPrefixes": [
+        "compound-process-stage-",
+        "compound-process-governance-",
+        "compound-process-decision-",
+        "compound-process-conclusion"
+      ]
+    },
+    {
+      "id": "STARTER-03",
+      "case": "waterfall",
+      "recipe": "evidence-bridge-with-drivers",
+      "applicability": {
+        "recipes": [
+          "evidence-bridge-with-drivers"
+        ]
+      },
+      "source": "waterfall/source.md",
+      "blueprint": "../../examples/synthetic-waterfall.blueprint.json",
+      "pptx": "waterfall/starter-waterfall.pptx",
+      "preview": "waterfall/slide-01.png",
+      "layout": "waterfall/slide-01.layout.json",
+      "candidateLayout": "waterfall/slide-01.layout.json",
+      "evaluation": "waterfall/evaluation.json",
+      "minimums": {
+        "bodyTextCharacters": 200,
+        "nativeElements": 55
+      },
+      "requiredObjectPrefixes": [
+        "compound-waterfall-start",
+        "compound-waterfall-price",
+        "compound-waterfall-end",
+        "compound-insight-"
+      ]
+    }
+  ]
+}

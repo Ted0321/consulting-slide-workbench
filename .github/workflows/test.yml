@@ -19,4 +19,5 @@ jobs:
           node --test "${tests[@]}"
       - name: Scan public files
         run: node scripts/public-scan.mjs .
-
+      - name: Verify public package manifest
+        run: node scripts/update-public-package-manifest.mjs

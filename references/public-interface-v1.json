@@ -61,6 +61,11 @@
     "renderer": [
       "Convert a valid blueprint into native editable PowerPoint objects.",
       "Own coordinates, fonts, colors, design tokens, and drawing behavior."
+    ],
+    "golden": [
+      "Remain outside normal authoring and generation context.",
+      "Run only as optional post-generation QA when a registered Recipe applies.",
+      "Return not-applicable when no registered Recipe applies; do not force another structure."
     ]
   },
   "conditions": {

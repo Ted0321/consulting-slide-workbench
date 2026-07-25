@@ -1,0 +1,68 @@
+{
+  "schema": "consulting-slide-starter-golden-evaluation/v1",
+  "id": "STARTER-01",
+  "case": "architecture",
+  "generatedAt": "2026-07-25T05:14:42.506Z",
+  "sourceType": "synthetic-public",
+  "promptVersion": "prompt-a/v3.3",
+  "blueprintVersion": "consulting-slide-blueprint/v2",
+  "recipe": "layered-architecture-with-learning-loop",
+  "layoutVariant": "hub-and-spoke",
+  "artifactSummary": {
+    "slides": 1,
+    "nativeShapes": 33,
+    "images": 0,
+    "fonts": [
+      "Noto Sans JP"
+    ],
+    "offSlide": 0,
+    "negativeSize": 0,
+    "roundedRectangles": 0,
+    "lowBodyFont": 0,
+    "estimatedTextOverflow": 0
+  },
+  "automatedChecks": {
+    "geometryQa": {
+      "passed": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "structureDensity": {
+      "passed": true,
+      "score": 100
+    },
+    "qualityScore": {
+      "passed": true,
+      "actual": 95,
+      "target": 85
+    },
+    "powerPointRoundTrip": {
+      "status": "passed",
+      "verifiedAt": "2026-07-25",
+      "method": "save-copy-reopen-render",
+      "postRoundTripGeometryQa": {
+        "passed": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    }
+  },
+  "humanAssessment": {
+    "status": "approved",
+    "reviewedAt": "2026-07-25",
+    "notes": [
+      "入力、中核、出力、実装基盤、学習ループの役割が視覚的に分離されている。",
+      "中心メッセージと中核エンジンが主役として読み取れる。",
+      "全面画像化せず、33個のネイティブ図形で構成されている。"
+    ]
+  },
+  "limitations": [
+    "PowerPoint往復検査は今回のWindows環境での結果であり、他のバージョンやフォント環境を保証しない。",
+    "意味の正しさは合成原文とBlueprintの対応を人が確認した結果である。"
+  ],
+  "sha256": {
+    "pptx": "3838e2b9e34e71518ebb048db3da379d6f4e0cbcb3fafebeb54705df2489e5c3",
+    "png": "46092d49d81e28347ad30c62c540b414709caafe047c6b8b3574ce3910527129",
+    "layout": "d746013d99a210103fed194fbc138363144bd0ffca0746a3bc91145784c90980"
+  }
+}

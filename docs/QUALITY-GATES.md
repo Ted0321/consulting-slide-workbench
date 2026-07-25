@@ -33,6 +33,8 @@ Repair may adjust drawing parameters within the existing semantic contract. It m
 
 Desktop PowerPoint is the final display authority on Windows. Generator previews are diagnostic.
 
+The bundled renderer opens the input, saves a copy inside an owned output directory, reopens that copy, and exports each slide as PNG. It never overwrites the input presentation.
+
 Record one of:
 
 - `passed`
@@ -41,3 +43,12 @@ Record one of:
 
 Never convert `not performed` into `passed`.
 
+## Optional Golden regression
+
+Golden regression runs only after a candidate build exists. It is not required for normal generation and must not influence Recipe or layout selection.
+
+- matching registered Recipe: evaluate the candidate against applicable structural baselines
+- no matching Recipe: record `not-applicable`
+- multiple applicable baselines: use the registry comparison policy; the public Starter registry defaults to `any-applicable-baseline`
+
+`not-applicable` is not a failure. Golden assets remain outside the authoring context.

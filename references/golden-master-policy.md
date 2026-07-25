@@ -7,6 +7,8 @@ Golden Masters are regression baselines, not runtime templates.
 - The builder must generate from the semantic blueprint and reusable component grammar.
 - A Golden Master PPTX, PNG, layout JSON, or source script must never be imported, cloned, traced, or read during normal generation.
 - Golden assets may be read only by QA and benchmark commands after a candidate deck has been generated.
+- Normal generation must pass without a Golden registry.
+- If no registered Golden applies to the generated Recipe, record `not-applicable` instead of forcing another structure.
 
 ## What a Golden Master stores
 
@@ -32,3 +34,4 @@ Do not add one merely because the company, industry, or color palette changes.
 
 First extract the reusable grammar, then register the approved artifact. The runtime selects and combines components from source relationships; it does not select a Golden Master by visual similarity.
 
+Register applicability by reusable relationship archetype or Recipe, not by company, industry, color, or visual resemblance. When multiple baselines apply, compare against the configured baseline set after generation; never inject those assets into authoring context.

@@ -60,3 +60,10 @@ test("public scan reports a personal path without exposing unrelated files", asy
   assert.equal(report.findings[0].id, "personal-user-path");
   assert.equal(report.findings[0].file, "bad.md");
 });
+
+test("PowerPoint round trip saves and reopens an owned copy without overwriting the input", async () => {
+  const script = await fs.readFile(new URL("./powerpoint-render.ps1", import.meta.url), "utf8");
+  assert.match(script, /\$pres\.SaveCopyAs\(\$roundTripPath,\s*24\)/u);
+  assert.match(script, /\$pp\.Presentations\.Open\(\$roundTripPath/u);
+  assert.doesNotMatch(script, /\$pres\.SaveAs\(\$sourcePath/u);
+});

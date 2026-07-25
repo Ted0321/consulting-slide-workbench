@@ -1,4 +1,4 @@
-# Windows PowerPoint desktop round-trip renderer.
+# Windows PowerPoint desktop save/reopen round-trip renderer.
 param(
   [Parameter(Mandatory=$true)][string]$Path,
   [Parameter(Mandatory=$true)][string]$OutDir
@@ -63,9 +63,24 @@ try {
     }
     Remove-Item -LiteralPath $candidate -Force
   }
+  $roundTripPath = Join-Path $renderDir 'roundtrip.pptx'
+  if (Test-Path -LiteralPath $roundTripPath -PathType Leaf) {
+    $candidate = [System.IO.Path]::GetFullPath($roundTripPath)
+    if ([System.IO.Path]::GetDirectoryName($candidate) -ne $renderDir) {
+      throw "POWERPOINT_OUTPUT_UNSAFE: Refusing to delete outside the owned render directory: $candidate"
+    }
+    Remove-Item -LiteralPath $candidate -Force
+  }
 
   $pp = New-Object -ComObject PowerPoint.Application
   $pres = $pp.Presentations.Open($sourcePath, -1, 0, 0)
+  # Save a copy so the user's input is never overwritten, then reopen the saved file.
+  Start-Sleep -Milliseconds 1500
+  $pres.SaveCopyAs($roundTripPath, 24)
+  $pres.Close()
+  [void][System.Runtime.InteropServices.Marshal]::ReleaseComObject($pres)
+  $pres = $null
+  $pres = $pp.Presentations.Open($roundTripPath, -1, 0, 0)
   # PowerPoint COM may return before native shapes are ready for export.
   Start-Sleep -Milliseconds 1500
   foreach ($sl in $pres.Slides) {

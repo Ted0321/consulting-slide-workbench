@@ -1,0 +1,2367 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/q1bmvr",
+    "id": "q1bmvr",
+    "slide": 1,
+    "layoutId": "7ffc5e7a-7681-4934-a889-d0dca6dd611c",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "4ffdfccd-b8d8-4af8-8b15-4c05b6d39bb2",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Noto Sans JP"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "7ffc5e7a-7681-4934-a889-d0dca6dd611c",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "4ffdfccd-b8d8-4af8-8b15-4c05b6d39bb2",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "4ffdfccd-b8d8-4af8-8b15-4c05b6d39bb2",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fyxobm58",
+      "id": "1",
+      "name": "frame-header-zone",
+      "bbox": [
+        0,
+        0,
+        1920,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#12385B",
+      "lineColor": "#12385B",
+      "lineWidth": 1
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "2",
+      "name": "frame-header-accent",
+      "bbox": [
+        0,
+        0,
+        13,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#69A9CF",
+      "lineColor": "#69A9CF",
+      "lineWidth": 1
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "3",
+      "name": "frame-eyebrow",
+      "bbox": [
+        62,
+        14,
+        920,
+        23
+      ],
+      "geometry": "rect",
+      "text": "SYNTHETIC SAMPLE",
+      "textPreview": "SYNTHETIC SAMPLE",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Noto Sans JP",
+        "color": "#9CC7E0",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "SYNTHETIC SAMPLE"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SYNTHETIC SAMPLE",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Noto Sans JP",
+            "color": "#9CC7E0",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "SYNTHETIC SAMPLE",
+              "fontSize": 14,
+              "typeface": "Noto Sans JP",
+              "color": "#9CC7E0",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "4",
+      "name": "frame-topic-title",
+      "bbox": [
+        62,
+        42,
+        1650,
+        53
+      ],
+      "geometry": "rect",
+      "text": "知識活用プラットフォーム",
+      "textPreview": "知識活用プラットフォーム",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 34,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "知識活用プラットフォーム"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "知識活用プラットフォーム",
+          "resolvedTextStyle": {
+            "fontSize": 34,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "知識活用プラットフォーム",
+              "fontSize": 34,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "5",
+      "name": "frame-page-marker",
+      "bbox": [
+        1760,
+        42,
+        98,
+        30
+      ],
+      "geometry": "rect",
+      "text": "01",
+      "textPreview": "01",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "Noto Sans JP",
+        "color": "#C5D6E3",
+        "bold": true,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "01"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "01",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#C5D6E3",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "01",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#C5D6E3",
+              "bold": true,
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8v6psfil",
+      "id": "6",
+      "name": "frame-lead-message",
+      "bbox": [
+        72,
+        134,
+        1790,
+        58
+      ],
+      "geometry": "rect",
+      "text": "共通知識基盤を中心に、入力・判断・実行・学習を接続することで部門ごとの重複作業を減らす。",
+      "textPreview": "共通知識基盤を中心に、入力・判断・実行・学習を接続することで部門ごとの重複作業を減らす。",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 21,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "共通知識基盤を中心に、入力・判断・実行・学習を接続することで部門ごとの重複作業を減らす。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "共通知識基盤を中心に、入力・判断・実行・学習を接続することで部門ごとの重複作業を減らす。",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "共通知識基盤を中心に、入力・判断・実行・学習を接続することで部門ごとの重複作業を減らす。",
+              "fontSize": 21,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xczed8v6",
+      "id": "7",
+      "name": "frame-lead-divider",
+      "bbox": [
+        42,
+        220,
+        1836,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "8",
+      "name": "frame-footer-divider",
+      "bbox": [
+        42,
+        977,
+        1836,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "9",
+      "name": "frame-source-note",
+      "bbox": [
+        60,
+        995,
+        1390,
+        29
+      ],
+      "geometry": "rect",
+      "text": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration.",
+      "textPreview": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 11,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration.",
+          "resolvedTextStyle": {
+            "fontSize": 11,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration.",
+              "fontSize": 11,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "10",
+      "name": "frame-package-label",
+      "bbox": [
+        1460,
+        1000,
+        398,
+        25
+      ],
+      "geometry": "rect",
+      "text": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD",
+      "textPreview": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 11,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD",
+          "resolvedTextStyle": {
+            "fontSize": 11,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD",
+              "fontSize": 11,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "11",
+      "name": "compound-architecture-heading",
+      "bbox": [
+        54,
+        246,
+        1814,
+        31
+      ],
+      "geometry": "rect",
+      "text": "価値・中核エンジン・基盤・学習を一体化",
+      "textPreview": "価値・中核エンジン・基盤・学習を一体化",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "Noto Sans JP",
+        "color": "#12385B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "価値・中核エンジン・基盤・学習を一体化"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "価値・中核エンジン・基盤・学習を一体化",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "Noto Sans JP",
+            "color": "#12385B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "価値・中核エンジン・基盤・学習を一体化",
+              "fontSize": 18,
+              "typeface": "Noto Sans JP",
+              "color": "#12385B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "12",
+      "name": "compound-architecture-heading-divider",
+      "bbox": [
+        54,
+        280,
+        1814,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "13",
+      "name": "compound-value-1",
+      "bbox": [
+        54,
+        300,
+        596.67,
+        86
+      ],
+      "geometry": "rect",
+      "text": "検索時間を短縮\n必要な根拠へ一つの入口から到達",
+      "textPreview": "検索時間を短縮 | 必要な根拠へ一つの入口から到達",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "検索時間を短縮"
+          },
+          {
+            "index": 2,
+            "text": "必要な根拠へ一つの入口から到達"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "検索時間を短縮",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "検索時間を短縮",
+              "fontSize": 19,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "必要な根拠へ一つの入口から到達",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "必要な根拠へ一つの入口から到達",
+              "fontSize": 19,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#DCEEF7",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "14",
+      "name": "compound-value-2",
+      "bbox": [
+        662.67,
+        300,
+        596.67,
+        86
+      ],
+      "geometry": "rect",
+      "text": "判断品質を統一\n共通ルールと履歴でばらつきを抑制",
+      "textPreview": "判断品質を統一 | 共通ルールと履歴でばらつきを抑制",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "判断品質を統一"
+          },
+          {
+            "index": 2,
+            "text": "共通ルールと履歴でばらつきを抑制"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "判断品質を統一",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "判断品質を統一",
+              "fontSize": 19,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "共通ルールと履歴でばらつきを抑制",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "共通ルールと履歴でばらつきを抑制",
+              "fontSize": 19,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#F1F7FA",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "15",
+      "name": "compound-value-3",
+      "bbox": [
+        1271.33,
+        300,
+        596.67,
+        86
+      ],
+      "geometry": "rect",
+      "text": "再利用を促進\n成果と改善知見を次の業務へ循環",
+      "textPreview": "再利用を促進 | 成果と改善知見を次の業務へ循環",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "再利用を促進"
+          },
+          {
+            "index": 2,
+            "text": "成果と改善知見を次の業務へ循環"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "再利用を促進",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "再利用を促進",
+              "fontSize": 19,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "成果と改善知見を次の業務へ循環",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "成果と改善知見を次の業務へ循環",
+              "fontSize": 19,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#F1F7FA",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "16",
+      "name": "compound-input-heading",
+      "bbox": [
+        54,
+        416,
+        420,
+        30
+      ],
+      "geometry": "rect",
+      "text": "業務からの入力",
+      "textPreview": "業務からの入力",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "Noto Sans JP",
+        "color": "#12385B",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "業務からの入力"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "業務からの入力",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Noto Sans JP",
+            "color": "#12385B",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "業務からの入力",
+              "fontSize": 20,
+              "typeface": "Noto Sans JP",
+              "color": "#12385B",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "17",
+      "name": "compound-input-1",
+      "bbox": [
+        54,
+        458,
+        420,
+        66
+      ],
+      "geometry": "rect",
+      "text": "文書\n規程・報告・議事録",
+      "textPreview": "文書 | 規程・報告・議事録",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "文書"
+          },
+          {
+            "index": 2,
+            "text": "規程・報告・議事録"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "文書",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "文書",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "規程・報告・議事録",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "規程・報告・議事録",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#F1F7FA",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rytsvu9k",
+      "id": "18",
+      "name": "compound-input-2",
+      "bbox": [
+        54,
+        536,
+        420,
+        66
+      ],
+      "geometry": "rect",
+      "text": "データ\n実績・KPI・利用履歴",
+      "textPreview": "データ | 実績・KPI・利用履歴",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "データ"
+          },
+          {
+            "index": 2,
+            "text": "実績・KPI・利用履歴"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "データ",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "データ",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "実績・KPI・利用履歴",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "実績・KPI・利用履歴",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#DCEEF7",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yd0z6103",
+      "id": "19",
+      "name": "compound-input-3",
+      "bbox": [
+        54,
+        614,
+        420,
+        66
+      ],
+      "geometry": "rect",
+      "text": "フィードバック\n修正・承認・例外",
+      "textPreview": "フィードバック | 修正・承認・例外",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "フィードバック"
+          },
+          {
+            "index": 2,
+            "text": "修正・承認・例外"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "フィードバック",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "フィードバック",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "修正・承認・例外",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "修正・承認・例外",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#F1F7FA",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "20",
+      "name": "compound-core",
+      "bbox": [
+        650,
+        458,
+        560,
+        222
+      ],
+      "geometry": "rect",
+      "text": "Knowledge Core\n検索・要約・根拠追跡\nアクセス権と出典を保ったまま、業務に必要な情報を構造化する",
+      "textPreview": "Knowledge Core | 検索・要約・根拠追跡 | アクセス権と出典を保ったまま、業務に必要な情報を構造化する",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 23,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Knowledge Core"
+          },
+          {
+            "index": 2,
+            "text": "検索・要約・根拠追跡"
+          },
+          {
+            "index": 3,
+            "text": "アクセス権と出典を保ったまま、業務に必要な情報"
+          },
+          {
+            "index": 4,
+            "text": "を構造化する"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Knowledge Core",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Knowledge Core",
+              "fontSize": 23,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "検索・要約・根拠追跡",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "検索・要約・根拠追跡",
+              "fontSize": 23,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "アクセス権と出典を保ったまま、業務に必要な情報を構造化する",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "アクセス権と出典を保ったまま、業務に必要な情報を構造化する",
+              "fontSize": 23,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#12385B",
+      "lineColor": "#12385B",
+      "lineWidth": 1
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "21",
+      "bbox": [
+        474,
+        491,
+        176,
+        78
+      ],
+      "geometry": "bentConnector3",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 2
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "22",
+      "bbox": [
+        474,
+        569,
+        176,
+        0
+      ],
+      "geometry": "straightConnector1",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 2
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "23",
+      "bbox": [
+        474,
+        569,
+        176,
+        78
+      ],
+      "verticalFlip": true,
+      "geometry": "bentConnector3",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 2
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "24",
+      "name": "compound-output",
+      "bbox": [
+        1380,
+        458,
+        488,
+        222
+      ],
+      "geometry": "rect",
+      "text": "業務への出力\n• 根拠付き回答\n• 判断材料と注意点\n• 再利用可能な業務部品\n人が承認し、実行結果を学習ループへ戻す",
+      "textPreview": "業務への出力 | • 根拠付き回答 | • 判断材料と注意点 | • 再利用可能な業務部品 | 人が承認し、実行結果を学習ループへ戻す",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 17,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 18,
+          "right": 20,
+          "bottom": 14,
+          "left": 22
+        }
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "業務への出力"
+          },
+          {
+            "index": 2,
+            "text": "• 根拠付き回答"
+          },
+          {
+            "index": 3,
+            "text": "• 判断材料と注意点"
+          },
+          {
+            "index": 4,
+            "text": "• 再利用可能な業務部品"
+          },
+          {
+            "index": 5,
+            "text": "人が承認し、実行結果を学習ループへ戻す"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "業務への出力",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "業務への出力",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "• 根拠付き回答",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• 根拠付き回答",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "• 判断材料と注意点",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• 判断材料と注意点",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "• 再利用可能な業務部品",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• 再利用可能な業務部品",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 5,
+          "text": "人が承認し、実行結果を学習ループへ戻す",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "人が承認し、実行結果を学習ループへ戻す",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#F1F7FA",
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "25",
+      "bbox": [
+        1210,
+        569,
+        170,
+        0
+      ],
+      "geometry": "straightConnector1",
+      "lineColor": "#267FB5",
+      "lineWidth": 3
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orytsvu9",
+      "id": "26",
+      "name": "compound-foundation-1",
+      "bbox": [
+        54,
+        714,
+        444.5,
+        82
+      ],
+      "geometry": "rect",
+      "text": "権限管理\n利用者と用途に応じて制御",
+      "textPreview": "権限管理 | 利用者と用途に応じて制御",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "権限管理"
+          },
+          {
+            "index": 2,
+            "text": "利用者と用途に応じて制御"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "権限管理",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "権限管理",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "利用者と用途に応じて制御",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "利用者と用途に応じて制御",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#DCEEF7",
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "27",
+      "name": "compound-foundation-2",
+      "bbox": [
+        510.5,
+        714,
+        444.5,
+        82
+      ],
+      "geometry": "rect",
+      "text": "品質管理\n出典・更新日・承認状態を保持",
+      "textPreview": "品質管理 | 出典・更新日・承認状態を保持",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "品質管理"
+          },
+          {
+            "index": 2,
+            "text": "出典・更新日・承認状態を保持"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "品質管理",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "品質管理",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "出典・更新日・承認状態を保持",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "出典・更新日・承認状態を保持",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#F1F7FA",
+      "lineWidth": 0
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6xkf6dcb",
+      "id": "28",
+      "name": "compound-foundation-3",
+      "bbox": [
+        967,
+        714,
+        444.5,
+        82
+      ],
+      "geometry": "rect",
+      "text": "監査ログ\n入力・判断・修正を追跡",
+      "textPreview": "監査ログ | 入力・判断・修正を追跡",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "監査ログ"
+          },
+          {
+            "index": 2,
+            "text": "入力・判断・修正を追跡"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "監査ログ",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "監査ログ",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "入力・判断・修正を追跡",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "入力・判断・修正を追跡",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#DCEEF7",
+      "lineWidth": 0
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zed8v6ps",
+      "id": "29",
+      "name": "compound-foundation-4",
+      "bbox": [
+        1423.5,
+        714,
+        444.5,
+        82
+      ],
+      "geometry": "rect",
+      "text": "共通API\n既存業務ツールと接続",
+      "textPreview": "共通API | 既存業務ツールと接続",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "共通API"
+          },
+          {
+            "index": 2,
+            "text": "既存業務ツールと接続"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "共通API",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "共通API",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "既存業務ツールと接続",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "既存業務ツールと接続",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#F1F7FA",
+      "lineWidth": 0
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pg3ex0nu",
+      "id": "30",
+      "name": "compound-loop-label",
+      "bbox": [
+        54,
+        826,
+        240,
+        90
+      ],
+      "geometry": "rect",
+      "text": "学習ループ",
+      "textPreview": "学習ループ",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "学習ループ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "学習ループ",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "学習ループ",
+              "fontSize": 18,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#12385B",
+      "lineWidth": 0
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wval87ed",
+      "id": "31",
+      "name": "compound-loop-stage-1",
+      "bbox": [
+        318,
+        826,
+        508.67,
+        90
+      ],
+      "geometry": "homePlate",
+      "text": "利用\n現場が業務で利用",
+      "textPreview": "利用 | 現場が業務で利用",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 10,
+          "right": 34,
+          "bottom": 10,
+          "left": 18
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "利用"
+          },
+          {
+            "index": 2,
+            "text": "現場が業務で利用"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "利用",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "利用",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "現場が業務で利用",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "現場が業務で利用",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#185A8D",
+      "lineWidth": 0
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7adsji5s",
+      "id": "32",
+      "name": "compound-loop-stage-2",
+      "bbox": [
+        838.67,
+        826,
+        508.67,
+        90
+      ],
+      "geometry": "homePlate",
+      "text": "評価\n修正理由と結果を記録",
+      "textPreview": "評価 | 修正理由と結果を記録",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 10,
+          "right": 34,
+          "bottom": 10,
+          "left": 18
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "評価"
+          },
+          {
+            "index": 2,
+            "text": "修正理由と結果を記録"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "評価",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "評価",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "修正理由と結果を記録",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "修正理由と結果を記録",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#267FB5",
+      "lineWidth": 0
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/epkzupwb",
+      "id": "33",
+      "name": "compound-loop-stage-3",
+      "bbox": [
+        1359.33,
+        826,
+        508.67,
+        90
+      ],
+      "geometry": "homePlate",
+      "text": "改善\n知識・ルール・部品を更新",
+      "textPreview": "改善 | 知識・ルール・部品を更新",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 10,
+          "right": 34,
+          "bottom": 10,
+          "left": 18
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "改善"
+          },
+          {
+            "index": 2,
+            "text": "知識・ルール・部品を更新"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "改善",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "改善",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "知識・ルール・部品を更新",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "知識・ルール・部品を更新",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#12385B",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

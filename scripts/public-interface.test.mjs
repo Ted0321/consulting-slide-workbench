@@ -76,4 +76,6 @@ test("Prompt, Blueprint, and renderer responsibilities remain separate", () => {
   assert.match(publicInterface.boundaries.prompt.join(" "), /Do not decide coordinates/);
   assert.match(publicInterface.boundaries.blueprint.join(" "), /Do not carry pixel coordinates/);
   assert.match(publicInterface.boundaries.renderer.join(" "), /Own coordinates/);
+  assert.match(publicInterface.boundaries.golden.join(" "), /outside normal authoring/);
+  assert.match(publicInterface.boundaries.golden.join(" "), /not-applicable/);
 });

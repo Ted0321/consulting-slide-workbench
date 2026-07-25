@@ -1,0 +1,3638 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/nbc3ek",
+    "id": "nbc3ek",
+    "slide": 1,
+    "layoutId": "76417e99-7206-42a3-aecb-b46cdb534f4e",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "810dfdb8-944c-4d97-9d3c-75d992c5d14b",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Noto Sans JP"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "76417e99-7206-42a3-aecb-b46cdb534f4e",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "810dfdb8-944c-4d97-9d3c-75d992c5d14b",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "810dfdb8-944c-4d97-9d3c-75d992c5d14b",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "1",
+      "name": "frame-header-zone",
+      "bbox": [
+        0,
+        0,
+        1920,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#12385B",
+      "lineColor": "#12385B",
+      "lineWidth": 1
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "2",
+      "name": "frame-header-accent",
+      "bbox": [
+        0,
+        0,
+        13,
+        116
+      ],
+      "geometry": "rect",
+      "fillColor": "#69A9CF",
+      "lineColor": "#69A9CF",
+      "lineWidth": 1
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "3",
+      "name": "frame-eyebrow",
+      "bbox": [
+        62,
+        14,
+        920,
+        23
+      ],
+      "geometry": "rect",
+      "text": "SYNTHETIC SAMPLE",
+      "textPreview": "SYNTHETIC SAMPLE",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Noto Sans JP",
+        "color": "#9CC7E0",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "SYNTHETIC SAMPLE"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SYNTHETIC SAMPLE",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Noto Sans JP",
+            "color": "#9CC7E0",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "SYNTHETIC SAMPLE",
+              "fontSize": 14,
+              "typeface": "Noto Sans JP",
+              "color": "#9CC7E0",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "4",
+      "name": "frame-topic-title",
+      "bbox": [
+        62,
+        42,
+        1650,
+        53
+      ],
+      "geometry": "rect",
+      "text": "収益改善ブリッジ",
+      "textPreview": "収益改善ブリッジ",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 34,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "収益改善ブリッジ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "収益改善ブリッジ",
+          "resolvedTextStyle": {
+            "fontSize": 34,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "収益改善ブリッジ",
+              "fontSize": 34,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "5",
+      "name": "frame-page-marker",
+      "bbox": [
+        1760,
+        42,
+        98,
+        30
+      ],
+      "geometry": "rect",
+      "text": "01",
+      "textPreview": "01",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "Noto Sans JP",
+        "color": "#C5D6E3",
+        "bold": true,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "01"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "01",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Noto Sans JP",
+            "color": "#C5D6E3",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "01",
+              "fontSize": 17,
+              "typeface": "Noto Sans JP",
+              "color": "#C5D6E3",
+              "bold": true,
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "6",
+      "name": "frame-lead-message",
+      "bbox": [
+        72,
+        134,
+        1790,
+        58
+      ],
+      "geometry": "rect",
+      "text": "価格・継続率・業務効率の改善が成長投資を吸収し、営業利益を4.2から5.2へ押し上げる。",
+      "textPreview": "価格・継続率・業務効率の改善が成長投資を吸収し、営業利益を4.2から5.2へ押し上げる。",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 21,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "価格・継続率・業務効率の改善が成長投資を吸収し、営業利益を4.2から5.2へ押し上げる。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "価格・継続率・業務効率の改善が成長投資を吸収し、営業利益を4.2から5.2へ押し上げる。",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "価格・継続率・業務効率の改善が成長投資を吸収し、営業利益を4.2から5.2へ押し上げる。",
+              "fontSize": 21,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "7",
+      "name": "frame-lead-divider",
+      "bbox": [
+        42,
+        220,
+        1836,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9s36hcrm",
+      "id": "8",
+      "name": "frame-footer-divider",
+      "bbox": [
+        42,
+        977,
+        1836,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g7adsji5",
+      "id": "9",
+      "name": "frame-source-note",
+      "bbox": [
+        60,
+        995,
+        1390,
+        29
+      ],
+      "geometry": "rect",
+      "text": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration.",
+      "textPreview": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 11,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration.",
+          "resolvedTextStyle": {
+            "fontSize": 11,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Synthetic public sample — fictional company and figures ／ All entities and values are fabricated for schema and rendering demonstration.",
+              "fontSize": 11,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y1kre1w7",
+      "id": "10",
+      "name": "frame-package-label",
+      "bbox": [
+        1460,
+        1000,
+        398,
+        25
+      ],
+      "geometry": "rect",
+      "text": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD",
+      "textPreview": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 11,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD",
+          "resolvedTextStyle": {
+            "fontSize": 11,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "PROMPT A v3.3 | BLUEPRINT v2 | NATIVE BUILD",
+              "fontSize": 11,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rmhk3q5o",
+      "id": "11",
+      "name": "compound-waterfall-heading",
+      "bbox": [
+        54,
+        250,
+        1188,
+        31
+      ],
+      "geometry": "rect",
+      "text": "営業利益の変化（架空単位）",
+      "textPreview": "営業利益の変化（架空単位）",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "Noto Sans JP",
+        "color": "#12385B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "営業利益の変化（架空単位）"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "営業利益の変化（架空単位）",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "Noto Sans JP",
+            "color": "#12385B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "営業利益の変化（架空単位）",
+              "fontSize": 18,
+              "typeface": "Noto Sans JP",
+              "color": "#12385B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g7adsji5",
+      "id": "12",
+      "name": "compound-waterfall-heading-divider",
+      "bbox": [
+        54,
+        284,
+        1188,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9s36hcrm",
+      "id": "13",
+      "name": "compound-waterfall-grid-0",
+      "bbox": [
+        90,
+        840,
+        1125,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yd0z6103",
+      "id": "14",
+      "name": "compound-waterfall-y-0",
+      "bbox": [
+        48,
+        828,
+        32,
+        24
+      ],
+      "geometry": "rect",
+      "text": "0",
+      "textPreview": "0",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "0"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "0",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "0",
+              "fontSize": 12,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rytsvu9k",
+      "id": "15",
+      "name": "compound-waterfall-grid-1",
+      "bbox": [
+        90,
+        764,
+        1125,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#D6E0E8",
+      "lineColor": "#D6E0E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gfmlkjm1",
+      "id": "16",
+      "name": "compound-waterfall-y-1",
+      "bbox": [
+        48,
+        752,
+        32,
+        24
+      ],
+      "geometry": "rect",
+      "text": "1",
+      "textPreview": "1",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "1",
+              "fontSize": 12,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/90je9cvi",
+      "id": "17",
+      "name": "compound-waterfall-grid-2",
+      "bbox": [
+        90,
+        688,
+        1125,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#D6E0E8",
+      "lineColor": "#D6E0E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "18",
+      "name": "compound-waterfall-y-2",
+      "bbox": [
+        48,
+        676,
+        32,
+        24
+      ],
+      "geometry": "rect",
+      "text": "2",
+      "textPreview": "2",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2",
+              "fontSize": 12,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "19",
+      "name": "compound-waterfall-grid-3",
+      "bbox": [
+        90,
+        612,
+        1125,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#D6E0E8",
+      "lineColor": "#D6E0E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "20",
+      "name": "compound-waterfall-y-3",
+      "bbox": [
+        48,
+        600,
+        32,
+        24
+      ],
+      "geometry": "rect",
+      "text": "3",
+      "textPreview": "3",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "3"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "3",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "3",
+              "fontSize": 12,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "21",
+      "name": "compound-waterfall-grid-4",
+      "bbox": [
+        90,
+        536,
+        1125,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#D6E0E8",
+      "lineColor": "#D6E0E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xczed8v6",
+      "id": "22",
+      "name": "compound-waterfall-y-4",
+      "bbox": [
+        48,
+        524,
+        32,
+        24
+      ],
+      "geometry": "rect",
+      "text": "4",
+      "textPreview": "4",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "4"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "4",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "4",
+              "fontSize": 12,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8v6psfil",
+      "id": "23",
+      "name": "compound-waterfall-grid-5",
+      "bbox": [
+        90,
+        460,
+        1125,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#D6E0E8",
+      "lineColor": "#D6E0E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fyxobm58",
+      "id": "24",
+      "name": "compound-waterfall-y-5",
+      "bbox": [
+        48,
+        448,
+        32,
+        24
+      ],
+      "geometry": "rect",
+      "text": "5",
+      "textPreview": "5",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "5"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "5",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "5",
+              "fontSize": 12,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qd4vmtwr",
+      "id": "25",
+      "name": "compound-waterfall-grid-6",
+      "bbox": [
+        90,
+        384,
+        1125,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#D6E0E8",
+      "lineColor": "#D6E0E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "26",
+      "name": "compound-waterfall-y-6",
+      "bbox": [
+        48,
+        372,
+        32,
+        24
+      ],
+      "geometry": "rect",
+      "text": "6",
+      "textPreview": "6",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Noto Sans JP",
+        "color": "#5F7085",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "6"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "6",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "typeface": "Noto Sans JP",
+            "color": "#5F7085",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "6",
+              "fontSize": 12,
+              "typeface": "Noto Sans JP",
+              "color": "#5F7085",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "27",
+      "name": "compound-waterfall-start",
+      "bbox": [
+        131.75,
+        520.8,
+        104,
+        319.2
+      ],
+      "geometry": "rect",
+      "text": "4.20",
+      "textPreview": "4.20",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 25,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 13,
+          "right": 5,
+          "bottom": 5,
+          "left": 5
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "4.20"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "4.20",
+          "resolvedTextStyle": {
+            "fontSize": 25,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "4.20",
+              "fontSize": 25,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#12385B",
+      "lineColor": "#12385B",
+      "lineWidth": 1
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "28",
+      "name": "compound-waterfall-label-start",
+      "bbox": [
+        105.75,
+        858,
+        156,
+        58
+      ],
+      "geometry": "rect",
+      "text": "期首利益",
+      "textPreview": "期首利益",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Noto Sans JP",
+        "color": "#12385B",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "期首利益"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "期首利益",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Noto Sans JP",
+            "color": "#12385B",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "期首利益",
+              "fontSize": 14,
+              "typeface": "Noto Sans JP",
+              "color": "#12385B",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "29",
+      "name": "compound-waterfall-price",
+      "bbox": [
+        319.25,
+        414.4,
+        104,
+        106.4
+      ],
+      "geometry": "rect",
+      "text": "+1.40",
+      "textPreview": "+1.40",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "+1.40"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "+1.40",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "+1.40",
+              "fontSize": 19,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#267FB5",
+      "lineColor": "#267FB5",
+      "lineWidth": 1
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kjm1cfa9",
+      "id": "30",
+      "name": "compound-waterfall-label-price",
+      "bbox": [
+        293.25,
+        858,
+        156,
+        58
+      ],
+      "geometry": "rect",
+      "text": "価格最適化",
+      "textPreview": "価格最適化",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 13,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "価格最適化"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "価格最適化",
+          "resolvedTextStyle": {
+            "fontSize": 13,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "価格最適化",
+              "fontSize": 13,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94fu18jq",
+      "id": "31",
+      "name": "compound-waterfall-growth",
+      "bbox": [
+        506.75,
+        414.4,
+        104,
+        60.8
+      ],
+      "geometry": "rect",
+      "text": "△0.80",
+      "textPreview": "△0.80",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 15,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "△0.80"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "△0.80",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "△0.80",
+              "fontSize": 15,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#D9485F",
+      "lineColor": "#D9485F",
+      "lineWidth": 1
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "32",
+      "name": "compound-waterfall-label-growth",
+      "bbox": [
+        480.75,
+        858,
+        156,
+        58
+      ],
+      "geometry": "rect",
+      "text": "成長投資",
+      "textPreview": "成長投資",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 13,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "成長投資"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "成長投資",
+          "resolvedTextStyle": {
+            "fontSize": 13,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "成長投資",
+              "fontSize": 13,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2p8nqxs",
+      "id": "33",
+      "name": "compound-waterfall-retention",
+      "bbox": [
+        694.25,
+        406.8,
+        104,
+        68.4
+      ],
+      "geometry": "rect",
+      "text": "+0.90",
+      "textPreview": "+0.90",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 15,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "+0.90"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "+0.90",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "+0.90",
+              "fontSize": 15,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#267FB5",
+      "lineColor": "#267FB5",
+      "lineWidth": 1
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gvy90je9",
+      "id": "34",
+      "name": "compound-waterfall-label-retention",
+      "bbox": [
+        668.25,
+        858,
+        156,
+        58
+      ],
+      "geometry": "rect",
+      "text": "継続率改善",
+      "textPreview": "継続率改善",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 13,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "継続率改善"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "継続率改善",
+          "resolvedTextStyle": {
+            "fontSize": 13,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "継続率改善",
+              "fontSize": 13,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gr2p8nq",
+      "id": "35",
+      "name": "compound-waterfall-cost",
+      "bbox": [
+        881.75,
+        406.8,
+        104,
+        38
+      ],
+      "geometry": "rect",
+      "text": "△0.50",
+      "textPreview": "△0.50",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 15,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 7,
+          "right": 9,
+          "bottom": 7,
+          "left": 9
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "△0.50"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "△0.50",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "△0.50",
+              "fontSize": 15,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#D9485F",
+      "lineColor": "#D9485F",
+      "lineWidth": 1
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2p8nqxs7",
+      "id": "36",
+      "name": "compound-waterfall-label-cost",
+      "bbox": [
+        855.75,
+        858,
+        156,
+        58
+      ],
+      "geometry": "rect",
+      "text": "基盤費増",
+      "textPreview": "基盤費増",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 13,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "基盤費増"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "基盤費増",
+          "resolvedTextStyle": {
+            "fontSize": 13,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "基盤費増",
+              "fontSize": 13,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ra5gbq1o",
+      "id": "37",
+      "name": "compound-waterfall-end",
+      "bbox": [
+        1069.25,
+        444.8,
+        104,
+        395.2
+      ],
+      "geometry": "rect",
+      "text": "5.20",
+      "textPreview": "5.20",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 25,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 13,
+          "right": 5,
+          "bottom": 5,
+          "left": 5
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "5.20"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "5.20",
+          "resolvedTextStyle": {
+            "fontSize": 25,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "5.20",
+              "fontSize": 25,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#185A8D",
+      "lineColor": "#185A8D",
+      "lineWidth": 1
+    },
+    {
+      "order": 38,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kzupwb2h",
+      "id": "38",
+      "name": "compound-waterfall-label-end",
+      "bbox": [
+        1043.25,
+        858,
+        156,
+        58
+      ],
+      "geometry": "rect",
+      "text": "期末利益",
+      "textPreview": "期末利益",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Noto Sans JP",
+        "color": "#12385B",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "期末利益"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "期末利益",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Noto Sans JP",
+            "color": "#12385B",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "期末利益",
+              "fontSize": 14,
+              "typeface": "Noto Sans JP",
+              "color": "#12385B",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 39,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9knih4by",
+      "id": "39",
+      "name": "compound-waterfall-connector-1",
+      "bbox": [
+        235.75,
+        519.8,
+        83.5,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 40,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lc7u54zi",
+      "id": "40",
+      "name": "compound-waterfall-connector-2",
+      "bbox": [
+        423.25,
+        413.4,
+        83.5,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 41,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wra5gbq1",
+      "id": "41",
+      "name": "compound-waterfall-connector-3",
+      "bbox": [
+        610.75,
+        474.2,
+        83.5,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 42,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/36hcrmhk",
+      "id": "42",
+      "name": "compound-waterfall-connector-4",
+      "bbox": [
+        798.25,
+        405.8,
+        83.5,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 43,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/eloj2t83",
+      "id": "43",
+      "name": "compound-waterfall-connector-5",
+      "bbox": [
+        985.75,
+        443.8,
+        83.5,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 44,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/l0rqd4vm",
+      "id": "44",
+      "name": "compound-waterfall-marker-1",
+      "bbox": [
+        407.25,
+        380,
+        42,
+        42
+      ],
+      "geometry": "ellipse",
+      "text": "1",
+      "textPreview": "1",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 5,
+          "right": 5,
+          "bottom": 5,
+          "left": 5
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "1",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#185A8D",
+      "lineColor": "#185A8D",
+      "lineWidth": 1
+    },
+    {
+      "order": 45,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wfyxobm5",
+      "id": "45",
+      "name": "compound-waterfall-marker-2",
+      "bbox": [
+        594.75,
+        510,
+        42,
+        42
+      ],
+      "geometry": "ellipse",
+      "text": "2",
+      "textPreview": "2",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 5,
+          "right": 5,
+          "bottom": 5,
+          "left": 5
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#D9485F",
+      "lineColor": "#D9485F",
+      "lineWidth": 1
+    },
+    {
+      "order": 46,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7u54zido",
+      "id": "46",
+      "name": "compound-waterfall-marker-3",
+      "bbox": [
+        782.25,
+        400,
+        42,
+        42
+      ],
+      "geometry": "ellipse",
+      "text": "3",
+      "textPreview": "3",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 5,
+          "right": 5,
+          "bottom": 5,
+          "left": 5
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "3"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "3",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "3",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#185A8D",
+      "lineColor": "#185A8D",
+      "lineWidth": 1
+    },
+    {
+      "order": 47,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ed8bat47",
+      "id": "47",
+      "name": "compound-insight-heading",
+      "bbox": [
+        1280,
+        250,
+        588,
+        31
+      ],
+      "geometry": "rect",
+      "text": "利益変化を生む3つの管理論点",
+      "textPreview": "利益変化を生む3つの管理論点",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "Noto Sans JP",
+        "color": "#12385B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "利益変化を生む3つの管理論点"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "利益変化を生む3つの管理論点",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "Noto Sans JP",
+            "color": "#12385B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "利益変化を生む3つの管理論点",
+              "fontSize": 18,
+              "typeface": "Noto Sans JP",
+              "color": "#12385B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 48,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/psfil0rq",
+      "id": "48",
+      "name": "compound-insight-heading-divider",
+      "bbox": [
+        1280,
+        284,
+        588,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 49,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7mp0bi9",
+      "id": "49",
+      "name": "compound-insight-1-number",
+      "bbox": [
+        1298,
+        312,
+        28,
+        30
+      ],
+      "geometry": "rect",
+      "text": "1",
+      "textPreview": "1",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "1",
+              "fontSize": 20,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 50,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/65wjudg7",
+      "id": "50",
+      "name": "compound-insight-1-title",
+      "bbox": [
+        1334,
+        308,
+        468,
+        40
+      ],
+      "geometry": "rect",
+      "text": "単価と利用量を同時管理",
+      "textPreview": "単価と利用量を同時管理",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "単価と利用量を同時管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "単価と利用量を同時管理",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "単価と利用量を同時管理",
+              "fontSize": 22,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 51,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zqtcj6to",
+      "id": "51",
+      "name": "compound-insight-1-badge",
+      "bbox": [
+        1818,
+        305,
+        42,
+        42
+      ],
+      "geometry": "ellipse",
+      "text": "1",
+      "textPreview": "1",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 5,
+          "right": 5,
+          "bottom": 5,
+          "left": 5
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "1",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#185A8D",
+      "lineColor": "#185A8D",
+      "lineWidth": 1
+    },
+    {
+      "order": 52,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/obm58z25",
+      "id": "52",
+      "name": "compound-insight-1-facts",
+      "bbox": [
+        1334,
+        356,
+        506,
+        76
+      ],
+      "geometry": "rect",
+      "text": "• 高付加価値プラン比率を拡大\n• 利用量に応じた段階価格を導入",
+      "textPreview": "• 高付加価値プラン比率を拡大 | • 利用量に応じた段階価格を導入",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 15,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• 高付加価値プラン比率を拡大"
+          },
+          {
+            "index": 2,
+            "text": "• 利用量に応じた段階価格を導入"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "• 高付加価値プラン比率を拡大",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• 高付加価値プラン比率を拡大",
+              "fontSize": 15,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "• 利用量に応じた段階価格を導入",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• 利用量に応じた段階価格を導入",
+              "fontSize": 15,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 53,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hwfyxobm",
+      "id": "53",
+      "name": "compound-insight-1-interpretation",
+      "bbox": [
+        1334,
+        463,
+        506,
+        42
+      ],
+      "geometry": "rect",
+      "text": "値上げ単独ではなく顧客価値との連動が前提",
+      "textPreview": "値上げ単独ではなく顧客価値との連動が前提",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 14,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "値上げ単独ではなく顧客価値との連動が前提"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "値上げ単独ではなく顧客価値との連動が前提",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "値上げ単独ではなく顧客価値との連動が前提",
+              "fontSize": 14,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 54,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6xkf6dcb",
+      "id": "54",
+      "name": "compound-insight-1-divider",
+      "bbox": [
+        1280,
+        514,
+        588,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 55,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zed8v6ps",
+      "id": "55",
+      "name": "compound-insight-2-number",
+      "bbox": [
+        1298,
+        523,
+        28,
+        30
+      ],
+      "geometry": "rect",
+      "text": "2",
+      "textPreview": "2",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2",
+              "fontSize": 20,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 56,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oza1gvy9",
+      "id": "56",
+      "name": "compound-insight-2-title",
+      "bbox": [
+        1334,
+        519,
+        468,
+        40
+      ],
+      "geometry": "rect",
+      "text": "成長投資の回収ゲート",
+      "textPreview": "成長投資の回収ゲート",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "成長投資の回収ゲート"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "成長投資の回収ゲート",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "成長投資の回収ゲート",
+              "fontSize": 22,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 57,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hk3q5o7q",
+      "id": "57",
+      "name": "compound-insight-2-badge",
+      "bbox": [
+        1818,
+        516,
+        42,
+        42
+      ],
+      "geometry": "ellipse",
+      "text": "2",
+      "textPreview": "2",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 5,
+          "right": 5,
+          "bottom": 5,
+          "left": 5
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#D9485F",
+      "lineColor": "#D9485F",
+      "lineWidth": 1
+    },
+    {
+      "order": 58,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "58",
+      "name": "compound-insight-2-facts",
+      "bbox": [
+        1334,
+        567,
+        506,
+        76
+      ],
+      "geometry": "rect",
+      "text": "• 案件ごとに回収期間を設定\n• 未達案件は次期投資を停止",
+      "textPreview": "• 案件ごとに回収期間を設定 | • 未達案件は次期投資を停止",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 15,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• 案件ごとに回収期間を設定"
+          },
+          {
+            "index": 2,
+            "text": "• 未達案件は次期投資を停止"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "• 案件ごとに回収期間を設定",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• 案件ごとに回収期間を設定",
+              "fontSize": 15,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "• 未達案件は次期投資を停止",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• 未達案件は次期投資を停止",
+              "fontSize": 15,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 59,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "59",
+      "name": "compound-insight-2-interpretation",
+      "bbox": [
+        1334,
+        674,
+        506,
+        42
+      ],
+      "geometry": "rect",
+      "text": "投資額より撤退基準の運用が利益を左右",
+      "textPreview": "投資額より撤退基準の運用が利益を左右",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 14,
+        "typeface": "Noto Sans JP",
+        "color": "#D9485F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "投資額より撤退基準の運用が利益を左右"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "投資額より撤退基準の運用が利益を左右",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Noto Sans JP",
+            "color": "#D9485F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "投資額より撤退基準の運用が利益を左右",
+              "fontSize": 14,
+              "typeface": "Noto Sans JP",
+              "color": "#D9485F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 60,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bi9s36hc",
+      "id": "60",
+      "name": "compound-insight-2-divider",
+      "bbox": [
+        1280,
+        725,
+        588,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#A8B8C7",
+      "lineColor": "#A8B8C7",
+      "lineWidth": 1
+    },
+    {
+      "order": 61,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ixczed8v",
+      "id": "61",
+      "name": "compound-insight-3-number",
+      "bbox": [
+        1298,
+        734,
+        28,
+        30
+      ],
+      "geometry": "rect",
+      "text": "3",
+      "textPreview": "3",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "3"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "3",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "3",
+              "fontSize": 20,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 62,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tovahoza",
+      "id": "62",
+      "name": "compound-insight-3-title",
+      "bbox": [
+        1334,
+        730,
+        468,
+        40
+      ],
+      "geometry": "rect",
+      "text": "継続率を先行指標化",
+      "textPreview": "継続率を先行指標化",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "継続率を先行指標化"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "継続率を先行指標化",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "継続率を先行指標化",
+              "fontSize": 22,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 63,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/032lszqt",
+      "id": "63",
+      "name": "compound-insight-3-badge",
+      "bbox": [
+        1818,
+        727,
+        42,
+        42
+      ],
+      "geometry": "ellipse",
+      "text": "3",
+      "textPreview": "3",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "Noto Sans JP",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 5,
+          "right": 5,
+          "bottom": 5,
+          "left": 5
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "3"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "3",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Noto Sans JP",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "3",
+              "fontSize": 16,
+              "typeface": "Noto Sans JP",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "#185A8D",
+      "lineColor": "#185A8D",
+      "lineWidth": 1
+    },
+    {
+      "order": 64,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bulwval8",
+      "id": "64",
+      "name": "compound-insight-3-facts",
+      "bbox": [
+        1334,
+        778,
+        506,
+        76
+      ],
+      "geometry": "rect",
+      "text": "• オンボーディング完了率を週次監視\n• 解約兆候を支援キューへ連携",
+      "textPreview": "• オンボーディング完了率を週次監視 | • 解約兆候を支援キューへ連携",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 15,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• オンボーディング完了率を週次監視"
+          },
+          {
+            "index": 2,
+            "text": "• 解約兆候を支援キューへ連携"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "• オンボーディング完了率を週次監視",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• オンボーディング完了率を週次監視",
+              "fontSize": 15,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "• 解約兆候を支援キューへ連携",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• 解約兆候を支援キューへ連携",
+              "fontSize": 15,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 65,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i9s36hcr",
+      "id": "65",
+      "name": "compound-insight-3-interpretation",
+      "bbox": [
+        1334,
+        885,
+        506,
+        42
+      ],
+      "geometry": "rect",
+      "text": "売上結果より早く顧客定着の変化を捉える",
+      "textPreview": "売上結果より早く顧客定着の変化を捉える",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 14,
+        "typeface": "Noto Sans JP",
+        "color": "#172235",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "売上結果より早く顧客定着の変化を捉える"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "売上結果より早く顧客定着の変化を捉える",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Noto Sans JP",
+            "color": "#172235",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "売上結果より早く顧客定着の変化を捉える",
+              "fontSize": 14,
+              "typeface": "Noto Sans JP",
+              "color": "#172235",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

@@ -22,6 +22,11 @@ https://github.com/Ted0321/consulting-slide-workbench
 5. references/system-architecture.md
 6. references/output-contract.md
 
+候補生成時の読み込み境界:
+- `benchmarks/starter-goldens/`は候補構造、Recipe、Layout Variantを選ぶ前に読まない
+- Starter Goldenや独自GoldenのPPTX、PNG、layout JSON、Blueprintを生成例として使わない
+- 通常生成はGoldenなしで完了させる
+
 進め方:
 1. リポジトリを取得し、既存ファイルを変更する前に構造を確認する
 2. OS、CPUアーキテクチャ、Node.js、フォント、PowerPoint、利用可能なPPTX生成ライブラリを調査する
@@ -30,10 +35,11 @@ https://github.com/Ted0321/consulting-slide-workbench
 5. Reference Trackが利用できなければ、docs/COMPATIBILITY.mdのPorting Trackを確認し、必要なrenderer adapterだけを実装する
 6. ライブラリやフォントのインストールが必要な場合は、内容と影響を説明して私の確認を取る
 7. `node scripts/setup.mjs --workspace <専用の新規フォルダ>`で作業場所を作る
-8. Prompt A v3.3、Slide Blueprint v2、デザインシステム、QA閾値を変更せず、合成サンプルを生成する
+8. Prompt A v3.3、Slide Blueprint v2、デザインシステム、QA閾値を変更せず、合成サンプルを環境確認用として生成する。サンプルの構図を利用者の資料へ転用しない
 9. 既存テストと代表smokeを実行する
-10. PowerPoint往復検査は、対話可能なWindows desktop PowerPointが利用できる場合だけ実行する
-11. 結果を、実施済み・未実施・失敗に分けて報告する
+10. Golden回帰は生成後の任意QAとして扱う。実行する場合はbuild manifestを渡し、Recipeが一致しない結果は`not-applicable`とする
+11. PowerPoint往復検査は、対話可能なWindows desktop PowerPointが利用できる場合だけ実行する
+12. 結果を、実施済み・未実施・`not-applicable`・失敗に分けて報告する
 
 変更してよい境界:
 - ランタイム探索

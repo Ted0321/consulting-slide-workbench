@@ -1,0 +1,68 @@
+{
+  "schema": "consulting-slide-starter-golden-evaluation/v1",
+  "id": "STARTER-02",
+  "case": "process",
+  "generatedAt": "2026-07-25T05:15:09.649Z",
+  "sourceType": "synthetic-public",
+  "promptVersion": "prompt-a/v3.3",
+  "blueprintVersion": "consulting-slide-blueprint/v2",
+  "recipe": "process-flow-with-governance",
+  "layoutVariant": "swimlane",
+  "artifactSummary": {
+    "slides": 1,
+    "nativeShapes": 30,
+    "images": 0,
+    "fonts": [
+      "Noto Sans JP"
+    ],
+    "offSlide": 0,
+    "negativeSize": 0,
+    "roundedRectangles": 0,
+    "lowBodyFont": 0,
+    "estimatedTextOverflow": 0
+  },
+  "automatedChecks": {
+    "geometryQa": {
+      "passed": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "structureDensity": {
+      "passed": true,
+      "score": 100
+    },
+    "qualityScore": {
+      "passed": true,
+      "actual": 95,
+      "target": 85
+    },
+    "powerPointRoundTrip": {
+      "status": "passed",
+      "verifiedAt": "2026-07-25",
+      "method": "save-copy-reopen-render",
+      "postRoundTripGeometryQa": {
+        "passed": true,
+        "errors": 0,
+        "warnings": 0
+      }
+    }
+  },
+  "humanAssessment": {
+    "status": "approved",
+    "reviewedAt": "2026-07-25",
+    "notes": [
+      "4段階の業務プロセス、統制・学習、判断基準が別レイヤーとして読める。",
+      "標準案件、例外案件、高影響案件の扱いが視覚的に区別されている。",
+      "全面画像化せず、30個のネイティブ図形で構成されている。"
+    ]
+  },
+  "limitations": [
+    "PowerPoint往復検査は今回のWindows環境での結果であり、他のバージョンやフォント環境を保証しない。",
+    "意味の正しさは合成原文とBlueprintの対応を人が確認した結果である。"
+  ],
+  "sha256": {
+    "pptx": "100f04b14325aa5ab799b9489f9c6cf5b5e096e0b79f2b8ab444a5b6e231bd58",
+    "png": "797eef43e1fd70e13e156751472c7342262668532ba03aaf3725c5b191c3c559",
+    "layout": "a6120f2003275c53d6f9a06050146ccbdf5947a21c97c90b45a9ed2d51e5299e"
+  }
+}
