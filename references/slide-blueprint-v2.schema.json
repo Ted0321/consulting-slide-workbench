@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/consulting-slide-blueprint-v2.schema.json",
+  "title": "Consulting Slide Blueprint v2",
+  "type": "object",
+  "required": ["schemaVersion", "deck"],
+  "properties": {
+    "schemaVersion": { "const": "consulting-slide-blueprint/v2" },
+    "deck": {
+      "type": "object",
+      "required": ["deckLabel", "slides"],
+      "properties": {
+        "deckLabel": { "type": "string" },
+        "slides": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/slide" }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "stringList": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "component": {
+      "type": "object",
+      "required": ["id", "kind", "role", "data"],
+      "properties": {
+        "id": { "type": "string" },
+        "kind": {
+          "enum": [
+            "waterfall",
+            "driver-explanation",
+            "milestone-roadmap",
+            "execution-lanes",
+            "bar-trend",
+            "line-trend",
+            "diverging-bars",
+            "insight-stack",
+            "value-band",
+            "system-core",
+            "foundation-band",
+            "learning-loop",
+            "comparison-matrix",
+            "decision-summary",
+            "metric-band",
+            "policy-levers",
+            "governance-loop",
+            "process-flow",
+            "capability-tree",
+            "economics-band"
+          ]
+        },
+        "role": { "enum": ["primary", "secondary", "supporting"] },
+        "semanticLayer": {
+          "enum": ["evidence", "state", "target", "response", "mechanism", "governance", "impact"]
+        },
+        "data": { "type": "object" }
+      },
+      "additionalProperties": false
+    },
+    "evidenceTrace": {
+      "type": "object",
+      "required": [
+        "leadEvidenceIds",
+        "componentEvidence",
+        "caveatEvidenceIds",
+        "omittedEvidence"
+      ],
+      "properties": {
+        "leadEvidenceIds": { "$ref": "#/$defs/stringList" },
+        "componentEvidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["componentId", "evidenceIds"],
+            "properties": {
+              "componentId": { "type": "string", "minLength": 1 },
+              "evidenceIds": { "$ref": "#/$defs/stringList" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "caveatEvidenceIds": { "$ref": "#/$defs/stringList" },
+        "omittedEvidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["evidenceId", "reason"],
+            "properties": {
+              "evidenceId": { "type": "string", "minLength": 1 },
+              "reason": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "slide": {
+      "type": "object",
+      "required": [
+        "id",
+        "topicTitle",
+        "lead",
+        "source",
+        "composition",
+        "layoutDecision",
+        "contentCoverage"
+      ],
+      "properties": {
+        "id": { "type": "string" },
+        "eyebrow": { "type": "string" },
+        "pageMarker": { "type": "string" },
+        "topicTitle": { "type": "string" },
+        "lead": { "type": "string" },
+        "leadSupport": { "type": "string" },
+        "source": {
+          "type": "object",
+          "required": ["label"],
+          "properties": {
+            "label": { "type": "string" },
+            "note": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "composition": {
+          "type": "object",
+          "required": ["recipe", "components", "integration"],
+          "properties": {
+            "recipe": {
+              "enum": [
+                "evidence-bridge-with-drivers",
+                "roadmap-with-execution-lanes",
+                "small-multiple-dashboard-with-insights",
+                "layered-architecture-with-learning-loop",
+                "comparison-matrix-with-decision",
+                "evidence-band-with-operating-levers",
+                "process-flow-with-governance",
+                "capability-map-with-economics"
+              ]
+            },
+            "layoutVariant": {
+              "enum": [
+                "stacked",
+                "convergent",
+                "left-to-right",
+                "matrix",
+                "vertical-spine",
+                "insight-rail",
+                "chart-grid",
+                "hero-plus-support",
+                "layered",
+                "hub-and-spoke",
+                "decision-rail",
+                "criteria-bands",
+                "option-scorecards",
+                "governance-rail",
+                "swimlane",
+                "stage-gates"
+              ]
+            },
+            "components": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 6,
+              "items": { "$ref": "#/$defs/component" }
+            },
+            "integration": {
+              "type": "object",
+              "required": ["mode", "readingOrder"],
+              "properties": {
+                "mode": { "enum": ["shared-markers", "shared-axis", "phase-alignment", "layer-flow"] },
+                "readingOrder": { "$ref": "#/$defs/stringList" }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "layoutDecision": {
+          "type": "object",
+          "required": ["candidates", "selected", "rationale"],
+          "properties": {
+            "candidates": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": { "type": "string" }
+            },
+            "selected": { "type": "string" },
+            "rationale": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "contentCoverage": {
+          "type": "object",
+          "required": ["sourceFacts", "usedFacts", "omittedFacts"],
+          "properties": {
+            "sourceFacts": { "type": "integer", "minimum": 1 },
+            "usedFacts": { "type": "integer", "minimum": 1 },
+            "omittedFacts": { "$ref": "#/$defs/stringList" }
+          },
+          "additionalProperties": false
+        },
+        "evidenceTrace": { "$ref": "#/$defs/evidenceTrace" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/consulting-slide-candidate-set-v1.schema.json",
+  "title": "Consulting Slide Candidate Set v1",
+  "type": "object",
+  "required": ["schemaVersion", "deckLabel", "cases"],
+  "properties": {
+    "schemaVersion": { "const": "consulting-slide-candidate-set/v1" },
+    "deckLabel": { "type": "string", "minLength": 1 },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "source", "candidates"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "source": {
+            "type": "object",
+            "required": ["label"],
+            "properties": {
+              "label": { "type": "string", "minLength": 1 },
+              "path": { "type": "string" }
+            },
+            "additionalProperties": false
+          },
+          "candidates": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "required": ["id", "relationship", "semanticScore", "layoutSignature", "slide"],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "relationship": { "type": "string", "minLength": 1 },
+                "blueprintVersion": { "const": "consulting-slide-blueprint/v2" },
+                "semanticScore": {
+                  "type": "object",
+                  "required": ["sourceFidelity", "relationshipFit", "messageSupport", "densityPotential", "editability"],
+                  "additionalProperties": { "type": "number", "minimum": 0, "maximum": 20 }
+                },
+                "layoutSignature": {
+                  "type": "object",
+                  "required": ["topology", "readingPath", "dominantAnchor", "dominantVisual", "zoneStructure", "mappingMethod"],
+                  "additionalProperties": { "type": "string", "minLength": 1 }
+                },
+                "relationshipSignature": {
+                  "type": "object",
+                  "required": [
+                    "primaryRelation",
+                    "argumentEntry",
+                    "argumentExit",
+                    "supportingRelation",
+                    "evidenceStrategy"
+                  ],
+                  "properties": {
+                    "primaryRelation": {
+                      "enum": [
+                        "comparison",
+                        "chronology",
+                        "process",
+                        "causality",
+                        "decomposition",
+                        "containment",
+                        "convergence",
+                        "feedback",
+                        "numeric-bridge"
+                      ]
+                    },
+                    "argumentEntry": {
+                      "enum": [
+                        "evidence",
+                        "driver",
+                        "actor",
+                        "stage",
+                        "option",
+                        "capability",
+                        "risk",
+                        "outcome"
+                      ]
+                    },
+                    "argumentExit": {
+                      "enum": [
+                        "decision",
+                        "impact",
+                        "action",
+                        "destination",
+                        "economics",
+                        "caveat"
+                      ]
+                    },
+                    "supportingRelation": {
+                      "enum": [
+                        "explanation",
+                        "governance",
+                        "comparison",
+                        "feedback",
+                        "convergence",
+                        "decomposition",
+                        "exception"
+                      ]
+                    },
+                    "evidenceStrategy": {
+                      "enum": [
+                        "numeric",
+                        "quotation",
+                        "classification",
+                        "operational",
+                        "mixed"
+                      ]
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "slide": { "type": "object" }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

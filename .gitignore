@@ -1,0 +1,7 @@
+local-workspace/
+outputs/
+.consulting-slide-pro-owner.json
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

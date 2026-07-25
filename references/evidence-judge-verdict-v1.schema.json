@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/consulting-slide-evidence-verdict-v1.schema.json",
+  "title": "Consulting Slide Evidence Judge Verdict v1",
+  "type": "object",
+  "required": ["schemaVersion", "packetDigest", "judge", "cases"],
+  "properties": {
+    "schemaVersion": { "const": "consulting-slide-evidence-verdict/v1" },
+    "packetDigest": { "type": "string", "minLength": 64, "maxLength": 64 },
+    "judge": {
+      "type": "object",
+      "required": ["provider", "model", "independentContext"],
+      "properties": {
+        "provider": { "type": "string" },
+        "model": { "type": "string" },
+        "independentContext": { "const": true }
+      },
+      "additionalProperties": false
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["caseId", "candidates"],
+        "properties": {
+          "caseId": { "type": "string" },
+          "candidates": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "required": ["blindId", "eligible", "scores", "claims"],
+              "properties": {
+                "blindId": { "type": "string" },
+                "eligible": { "type": "boolean" },
+                "scores": {
+                  "type": "object",
+                  "required": ["sourceFidelity", "inferenceDiscipline", "caveatIntegrity"],
+                  "properties": {
+                    "sourceFidelity": { "type": "number", "minimum": 0, "maximum": 100 },
+                    "inferenceDiscipline": { "type": "number", "minimum": 0, "maximum": 100 },
+                    "caveatIntegrity": { "type": "number", "minimum": 0, "maximum": 100 }
+                  },
+                  "additionalProperties": false
+                },
+                "claims": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["claimId", "status", "severity", "sourceQuote", "rationale"],
+                    "properties": {
+                      "claimId": { "type": "string" },
+                      "status": { "enum": ["supported", "partially-supported", "unsupported", "not-verifiable"] },
+                      "severity": { "enum": ["critical", "major", "minor"] },
+                      "sourceQuote": { "type": "string" },
+                      "rationale": { "type": "string" }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "blockers": { "type": "array", "items": { "type": "string" } }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

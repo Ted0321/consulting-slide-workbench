@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "consulting-slide-blueprint/v1",
+  "deck": {
+    "deckLabel": "CONSULTING SLIDE PRO / PATTERN SMOKE TEST",
+    "slides": [
+      {
+        "id": "T-01",
+        "pageMarker": "T-01",
+        "topicTitle": "事業変革ロードマップ",
+        "lead": "基盤整備から実装、全社展開へ進み、各段階の管理を経営計画へ接続する",
+        "leadSupport": "本ページの文言は描画機能を確認するための検証用データ",
+        "pattern": "roadmap",
+        "layoutDecision": { "candidates": ["横型矢羽根", "縦型年表", "マイルストーン表"], "selected": "横型矢羽根", "rationale": "時間の進行と段階の接続を同時に確認するため" },
+        "source": { "label": "Source: consulting-slide-pro pattern smoke fixture", "note": "検証用データ" },
+        "content": {
+          "contextLabel": "長期目標から実行管理までを一つの時間軸で接続",
+          "milestones": [
+            { "period": "2026", "title": "基盤整備", "detailTitle": "共通基盤を確立", "details": ["対象業務とKPIを確定", "データ定義を統一"] },
+            { "period": "2027", "title": "実装拡大", "detailTitle": "重点領域へ展開", "details": ["複数部門へ実装", "効果と課題を検証"] },
+            { "period": "2028", "title": "全社定着", "detailTitle": "経営管理へ統合", "details": ["運用を標準化", "計画・予算へ反映"] }
+          ],
+          "lanesTitle": "時間軸を実行へ接続する管理設計",
+          "lanes": [
+            { "label": "対象", "stages": ["重点業務", "複数部門", "全社標準"] },
+            { "label": "実行", "stages": ["設計", "導入・検証", "運用定着"] },
+            { "label": "経営", "stages": ["KPI設定", "進捗レビュー", "計画へ反映"] }
+          ]
+        }
+      },
+      {
+        "id": "T-02",
+        "pageMarker": "T-02",
+        "topicTitle": "意思決定プロセス",
+        "lead": "情報収集から評価、決裁、実行までを一貫させ、判断根拠を各段階で引き継ぐ",
+        "leadSupport": "本ページの文言は描画機能を確認するための検証用データ",
+        "pattern": "process-flow",
+        "layoutDecision": { "candidates": ["横型プロセス", "スイムレーン", "入力出力表"], "selected": "横型プロセス", "rationale": "段階間の順序と判断材料の引継ぎを確認するため" },
+        "source": { "label": "Source: consulting-slide-pro pattern smoke fixture", "note": "検証用データ" },
+        "content": {
+          "sectionTitle": "入力から意思決定、実行への流れ",
+          "stages": [
+            { "title": "情報収集", "subtitle": "事実を揃える", "bullets": ["対象と期間を明示", "一次情報を優先"] },
+            { "title": "構造化", "subtitle": "論点を整理", "bullets": ["事実と仮説を分離", "関係性を判定"] },
+            { "title": "評価・決裁", "subtitle": "選択肢を比較", "bullets": ["判断軸を統一", "例外条件を確認"] },
+            { "title": "実行・学習", "subtitle": "結果を戻す", "bullets": ["進捗を測定", "次回判断へ反映"] }
+          ],
+          "inputs": ["一次資料", "利用者の判断事項"],
+          "outputs": ["意思決定", "実行責任", "検証項目"]
+        }
+      },
+      {
+        "id": "T-03",
+        "pageMarker": "T-03",
+        "topicTitle": "業務システム構成",
+        "lead": "利用者と外部サービスを中核基盤で接続し、業務・データ・統制を階層別に管理する",
+        "leadSupport": "本ページの文言は描画機能を確認するための検証用データ",
+        "pattern": "system-map",
+        "layoutDecision": { "candidates": ["三列レイヤー", "上下レイヤー", "ハブ型"], "selected": "三列レイヤー", "rationale": "利用者、中核、外部境界を明確にするため" },
+        "source": { "label": "Source: consulting-slide-pro pattern smoke fixture", "note": "検証用データ" },
+        "content": {
+          "sectionTitle": "利用者・中核基盤・外部連携の境界",
+          "leftTitle": "利用者・業務",
+          "leftActors": [
+            { "title": "現場利用者", "details": ["申請", "照会"] },
+            { "title": "管理者", "details": ["承認", "監視"] },
+            { "title": "経営層", "details": ["KPI確認", "判断"] }
+          ],
+          "centerTitle": "統合業務プラットフォーム",
+          "layers": [
+            { "title": "業務アプリケーション", "details": ["申請", "承認", "分析"] },
+            { "title": "共通サービス", "details": ["認証", "通知", "ワークフロー"] },
+            { "title": "データ基盤", "details": ["マスター", "履歴", "ログ"] },
+            { "title": "運用・統制", "details": ["監視", "権限", "バックアップ"] }
+          ],
+          "rightTitle": "外部連携",
+          "rightSystems": [
+            { "title": "外部API", "details": ["データ取得"] },
+            { "title": "会計システム", "details": ["仕訳連携"] },
+            { "title": "分析サービス", "details": ["モデル実行"] }
+          ]
+        }
+      },
+      {
+        "id": "T-04",
+        "pageMarker": "T-04",
+        "topicTitle": "営業利益の増減要因",
+        "lead": "増益施策は一部寄与したものの、コスト増が上回り、期末利益は期初を下回る",
+        "leadSupport": "数値は描画機能を確認するための検証用データ",
+        "pattern": "evidence-composite",
+        "layoutDecision": { "candidates": ["ウォーターフォール＋示唆", "全面グラフ", "要因表"], "selected": "ウォーターフォール＋示唆", "rationale": "数値整合と背景説明を同じページで示すため" },
+        "source": { "label": "Source: consulting-slide-pro pattern smoke fixture", "note": "検証用データ" },
+        "content": {
+          "chart": { "type": "waterfall", "title": "営業利益ブリッジ（検証用単位）", "categories": ["期初", "販売努力", "原価", "為替", "諸経費"], "values": [4.8, 0.7, -0.1, -0.2, -2.0], "endLabel": "期末", "endValue": 3.2 },
+          "insightsTitle": "増減の構造と背景",
+          "insights": [
+            { "title": "最大の減益要因", "bullets": ["諸経費が利益を押し下げ"] , "accent": true},
+            { "title": "増益要因による相殺", "bullets": ["販売努力が一部を吸収"] },
+            { "title": "残る検証事項", "bullets": ["費用増の継続性を確認"] }
+          ]
+        }
+      }
+    ]
+  }
+}

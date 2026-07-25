@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/consulting-slide-evidence-packet-v1.schema.json",
+  "title": "Consulting Slide Evidence Judge Packet v1",
+  "type": "object",
+  "required": ["schemaVersion", "packetDigest", "instructions", "cases"],
+  "properties": {
+    "schemaVersion": { "const": "consulting-slide-evidence-packet/v1" },
+    "packetDigest": { "type": "string", "minLength": 64, "maxLength": 64 },
+    "instructions": { "type": "array", "items": { "type": "string" } },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["caseId", "source", "candidates"],
+        "properties": {
+          "caseId": { "type": "string" },
+          "source": {
+            "type": "object",
+            "required": ["label", "digest", "text"],
+            "properties": {
+              "label": { "type": "string" },
+              "digest": { "type": "string", "minLength": 64, "maxLength": 64 },
+              "text": { "type": "string" }
+            },
+            "additionalProperties": false
+          },
+          "candidates": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "required": ["blindId", "claims"],
+              "properties": {
+                "blindId": { "type": "string" },
+                "claims": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["claimId", "text", "path", "severity", "claimType"],
+                    "properties": {
+                      "claimId": { "type": "string" },
+                      "text": { "type": "string" },
+                      "path": { "type": "string" },
+                      "severity": { "enum": ["critical", "major", "minor"] },
+                      "claimType": { "type": "string" }
+                    },
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

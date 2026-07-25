@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "consulting-slide-blueprint/v2",
+  "deck": {
+    "deckLabel": "Synthetic public sample — process-flow-with-governance",
+    "slides": [
+      {
+        "id": "synthetic-process",
+        "eyebrow": "SYNTHETIC SAMPLE",
+        "pageMarker": "01",
+        "topicTitle": "申請審査プロセス",
+        "lead": "自動確認と人の判断を段階分離し、例外だけを専門担当へ集中させる。",
+        "source": {
+          "label": "Synthetic public sample — fictional company and figures",
+          "note": "All entities and values are fabricated for schema and rendering demonstration."
+        },
+        "composition": {
+          "recipe": "process-flow-with-governance",
+          "layoutVariant": "swimlane",
+          "components": [
+            {
+              "id": "process",
+              "kind": "process-flow",
+              "role": "primary",
+              "semanticLayer": "mechanism",
+              "data": {
+                "title": "4段階で標準案件と例外案件を分岐",
+                "stages": [
+                  {
+                    "title": "受付",
+                    "detail": "入力項目と添付を確認",
+                    "outputs": [
+                      "受付番号を採番",
+                      "不足項目を返却"
+                    ]
+                  },
+                  {
+                    "title": "自動確認",
+                    "detail": "形式・重複・基準値を照合",
+                    "outputs": [
+                      "標準案件を判定",
+                      "例外理由を記録"
+                    ]
+                  },
+                  {
+                    "title": "人による審査",
+                    "detail": "例外と高影響案件を確認",
+                    "outputs": [
+                      "根拠を確認",
+                      "承認条件を記録"
+                    ]
+                  },
+                  {
+                    "title": "通知・記録",
+                    "detail": "結果と次アクションを通知",
+                    "outputs": [
+                      "申請者へ通知",
+                      "監査ログを保存"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "governance",
+              "kind": "governance-loop",
+              "role": "secondary",
+              "semanticLayer": "governance",
+              "data": {
+                "title": "統制と継続改善",
+                "stages": [
+                  {
+                    "title": "週次確認",
+                    "detail": "例外件数と滞留時間を確認"
+                  },
+                  {
+                    "title": "原因分析",
+                    "detail": "誤判定と差戻し理由を分類"
+                  },
+                  {
+                    "title": "基準更新",
+                    "detail": "承認済み変更だけを反映"
+                  }
+                ],
+                "note": "自動判定基準の変更は、業務責任者と統制担当の共同承認を必須とする。"
+              }
+            },
+            {
+              "id": "decision",
+              "kind": "decision-summary",
+              "role": "secondary",
+              "semanticLayer": "response",
+              "data": {
+                "title": "判断基準",
+                "items": [
+                  {
+                    "label": "標準案件",
+                    "action": "自動で次工程へ",
+                    "rationale": "全項目が基準内"
+                  },
+                  {
+                    "label": "例外案件",
+                    "action": "専門担当へ割当",
+                    "rationale": "不足・矛盾・基準外を検知",
+                    "accent": "red"
+                  },
+                  {
+                    "label": "高影響案件",
+                    "action": "責任者承認を追加",
+                    "rationale": "金額または影響度が閾値超過"
+                  }
+                ],
+                "conclusion": "人は例外判断と基準改善へ集中し、標準案件は一貫した手順で処理する。"
+              }
+            }
+          ],
+          "integration": {
+            "mode": "phase-alignment",
+            "readingOrder": [
+              "process-flow",
+              "governance-loop",
+              "decision-summary"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "governance-rail",
+            "swimlane",
+            "stage-gates"
+          ],
+          "selected": "swimlane",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 12,
+          "usedFacts": 12,
+          "omittedFacts": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/consulting-slide-evidence-ledger-v1.schema.json",
+  "title": "Consulting Slide Evidence Ledger v1",
+  "type": "object",
+  "required": ["schemaVersion", "deckLabel", "cases"],
+  "properties": {
+    "schemaVersion": { "const": "consulting-slide-evidence-ledger/v1" },
+    "deckLabel": { "type": "string", "minLength": 1 },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/case" }
+    }
+  },
+  "$defs": {
+    "stringList": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "evidenceUnit": {
+      "type": "object",
+      "required": ["id", "kind", "statement", "importance"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "kind": {
+          "enum": ["fact", "synthesis", "implication", "caveat", "unknown"]
+        },
+        "statement": { "type": "string", "minLength": 1 },
+        "quote": { "type": "string" },
+        "locator": { "type": "string" },
+        "importance": {
+          "enum": ["critical", "major", "minor"]
+        },
+        "supports": { "$ref": "#/$defs/stringList" },
+        "exactValues": { "$ref": "#/$defs/stringList" },
+        "entities": { "$ref": "#/$defs/stringList" },
+        "eligibleRelations": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "comparison",
+              "chronology",
+              "process",
+              "causality",
+              "decomposition",
+              "containment",
+              "convergence",
+              "feedback",
+              "numeric-bridge"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "relationship": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "statement",
+        "fromEvidenceIds",
+        "toEvidenceIds",
+        "evidenceIds",
+        "basis"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "type": {
+          "enum": [
+            "comparison",
+            "chronology",
+            "process",
+            "causality",
+            "decomposition",
+            "containment",
+            "convergence",
+            "feedback",
+            "numeric-bridge"
+          ]
+        },
+        "statement": { "type": "string", "minLength": 1 },
+        "fromEvidenceIds": { "$ref": "#/$defs/stringList" },
+        "toEvidenceIds": { "$ref": "#/$defs/stringList" },
+        "evidenceIds": { "$ref": "#/$defs/stringList" },
+        "basis": { "enum": ["explicit", "derived"] }
+      },
+      "additionalProperties": false
+    },
+    "case": {
+      "type": "object",
+      "required": ["id", "source", "evidenceUnits", "argumentMap"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "source": {
+          "type": "object",
+          "required": ["label", "text"],
+          "properties": {
+            "label": { "type": "string", "minLength": 1 },
+            "text": { "type": "string", "minLength": 1 },
+            "locator": { "type": "string" },
+            "digest": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "evidenceUnits": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidenceUnit" }
+        },
+        "argumentMap": {
+          "type": "object",
+          "required": [
+            "decisionQuestion",
+            "topic",
+            "leadClaim",
+            "leadEvidenceIds",
+            "relationships"
+          ],
+          "properties": {
+            "decisionQuestion": { "type": "string", "minLength": 1 },
+            "topic": { "type": "string", "minLength": 1 },
+            "leadClaim": { "type": "string", "minLength": 1 },
+            "leadEvidenceIds": { "$ref": "#/$defs/stringList" },
+            "caveatEvidenceIds": { "$ref": "#/$defs/stringList" },
+            "unknownEvidenceIds": { "$ref": "#/$defs/stringList" },
+            "relationships": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/relationship" }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "consulting-slide-blueprint/v2",
+  "deck": {
+    "deckLabel": "Synthetic public sample — evidence-bridge-with-drivers",
+    "slides": [
+      {
+        "id": "synthetic-waterfall",
+        "eyebrow": "SYNTHETIC SAMPLE",
+        "pageMarker": "01",
+        "topicTitle": "収益改善ブリッジ",
+        "lead": "価格・継続率・業務効率の改善が成長投資を吸収し、営業利益を4.2から5.2へ押し上げる。",
+        "source": {
+          "label": "Synthetic public sample — fictional company and figures",
+          "note": "All entities and values are fabricated for schema and rendering demonstration."
+        },
+        "composition": {
+          "recipe": "evidence-bridge-with-drivers",
+          "layoutVariant": "stacked",
+          "components": [
+            {
+              "id": "waterfall",
+              "kind": "waterfall",
+              "role": "primary",
+              "semanticLayer": "evidence",
+              "data": {
+                "title": "営業利益の変化（架空単位）",
+                "ticks": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "steps": [
+                  {
+                    "id": "start",
+                    "label": "期首利益",
+                    "value": 4.2,
+                    "type": "total"
+                  },
+                  {
+                    "id": "price",
+                    "label": "価格最適化",
+                    "value": 1.4,
+                    "type": "delta",
+                    "emphasis": true
+                  },
+                  {
+                    "id": "growth",
+                    "label": "成長投資",
+                    "value": -0.8,
+                    "type": "delta"
+                  },
+                  {
+                    "id": "retention",
+                    "label": "継続率改善",
+                    "value": 0.9,
+                    "type": "delta"
+                  },
+                  {
+                    "id": "cost",
+                    "label": "基盤費増",
+                    "value": -0.5,
+                    "type": "delta"
+                  },
+                  {
+                    "id": "end",
+                    "label": "期末利益",
+                    "value": 5.2,
+                    "type": "total"
+                  }
+                ],
+                "markers": [
+                  {
+                    "stepIndex": 1,
+                    "value": "1",
+                    "y": 380
+                  },
+                  {
+                    "stepIndex": 2,
+                    "value": "2",
+                    "y": 510,
+                    "accent": "red"
+                  },
+                  {
+                    "stepIndex": 3,
+                    "value": "3",
+                    "y": 400
+                  }
+                ]
+              }
+            },
+            {
+              "id": "drivers",
+              "kind": "driver-explanation",
+              "role": "secondary",
+              "semanticLayer": "mechanism",
+              "data": {
+                "title": "利益変化を生む3つの管理論点",
+                "items": [
+                  {
+                    "title": "単価と利用量を同時管理",
+                    "marker": "1",
+                    "facts": [
+                      "高付加価値プラン比率を拡大",
+                      "利用量に応じた段階価格を導入"
+                    ],
+                    "interpretation": "値上げ単独ではなく顧客価値との連動が前提"
+                  },
+                  {
+                    "title": "成長投資の回収ゲート",
+                    "marker": "2",
+                    "accent": "red",
+                    "facts": [
+                      "案件ごとに回収期間を設定",
+                      "未達案件は次期投資を停止"
+                    ],
+                    "interpretation": "投資額より撤退基準の運用が利益を左右"
+                  },
+                  {
+                    "title": "継続率を先行指標化",
+                    "marker": "3",
+                    "facts": [
+                      "オンボーディング完了率を週次監視",
+                      "解約兆候を支援キューへ連携"
+                    ],
+                    "interpretation": "売上結果より早く顧客定着の変化を捉える"
+                  }
+                ]
+              }
+            }
+          ],
+          "integration": {
+            "mode": "shared-markers",
+            "readingOrder": [
+              "waterfall",
+              "driver-explanation"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "stacked",
+            "convergent",
+            "left-to-right"
+          ],
+          "selected": "stacked",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 12,
+          "usedFacts": 12,
+          "omittedFacts": []
+        }
+      }
+    ]
+  }
+}

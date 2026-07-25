@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "consulting-slide-blueprint/v2",
+  "deck": {
+    "deckLabel": "Synthetic public sample — roadmap-with-execution-lanes",
+    "slides": [
+      {
+        "id": "synthetic-roadmap",
+        "eyebrow": "SYNTHETIC SAMPLE",
+        "pageMarker": "01",
+        "topicTitle": "サービス展開ロードマップ",
+        "lead": "標準化、限定展開、全社展開を段階化し、各フェーズの判定基準と運営責任を揃える。",
+        "source": {
+          "label": "Synthetic public sample — fictional company and figures",
+          "note": "All entities and values are fabricated for schema and rendering demonstration."
+        },
+        "composition": {
+          "recipe": "roadmap-with-execution-lanes",
+          "layoutVariant": "stacked",
+          "components": [
+            {
+              "id": "roadmap",
+              "kind": "milestone-roadmap",
+              "role": "primary",
+              "semanticLayer": "target",
+              "data": {
+                "title": "3フェーズで利用範囲と運用品質を拡張",
+                "milestones": [
+                  {
+                    "label": "Phase 1｜標準化",
+                    "title": "共通手順を固定",
+                    "detail": "対象業務、入力形式、承認基準を定義し、再現可能な最小構成を確立する。担当者が同じ手順で再実行できる状態を移行条件とする。"
+                  },
+                  {
+                    "label": "Phase 2｜限定展開",
+                    "title": "2部門で運用検証",
+                    "detail": "処理時間、修正率、利用継続率を計測し、例外処理と教育内容を更新する。部門差による追加要件は共通化可否を判定する。"
+                  },
+                  {
+                    "label": "Phase 3｜全社展開",
+                    "title": "運営モデルを移管",
+                    "detail": "責任者、月次レビュー、改善バックログを常設し、部門横断で再利用する。品質と利用定着を同じ運営会議で継続管理する。"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lanes",
+              "kind": "execution-lanes",
+              "role": "secondary",
+              "semanticLayer": "governance",
+              "data": {
+                "title": "実行レーンとフェーズ移行条件",
+                "rows": [
+                  {
+                    "label": "製品・業務",
+                    "steps": [
+                      "標準フロー確定",
+                      "例外処理を検証",
+                      "共通部品として展開"
+                    ]
+                  },
+                  {
+                    "label": "利用定着",
+                    "content": "操作ガイド整備  ｜  部門チャンピオン育成  ｜  利用率と定着率を月次確認"
+                  },
+                  {
+                    "label": "判定ゲート",
+                    "content": "品質基準達成  ｜  修正率10%未満  ｜  責任者と改善サイクルを移管"
+                  }
+                ]
+              }
+            }
+          ],
+          "integration": {
+            "mode": "phase-alignment",
+            "readingOrder": [
+              "milestone-roadmap",
+              "execution-lanes"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "stacked",
+            "matrix",
+            "vertical-spine"
+          ],
+          "selected": "stacked",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 12,
+          "usedFacts": 12,
+          "omittedFacts": []
+        }
+      }
+    ]
+  }
+}

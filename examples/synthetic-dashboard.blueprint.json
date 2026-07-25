@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "consulting-slide-blueprint/v2",
+  "deck": {
+    "deckLabel": "Synthetic public sample — small-multiple-dashboard-with-insights",
+    "slides": [
+      {
+        "id": "synthetic-dashboard",
+        "eyebrow": "SYNTHETIC SAMPLE",
+        "pageMarker": "01",
+        "topicTitle": "事業運営ダッシュボード",
+        "lead": "売上は拡大している一方、解約率の改善が鈍く、次の成長には定着施策の優先が必要。",
+        "source": {
+          "label": "Synthetic public sample — fictional company and figures",
+          "note": "All entities and values are fabricated for schema and rendering demonstration."
+        },
+        "composition": {
+          "recipe": "small-multiple-dashboard-with-insights",
+          "layoutVariant": "chart-grid",
+          "components": [
+            {
+              "id": "revenue",
+              "kind": "bar-trend",
+              "role": "primary",
+              "semanticLayer": "evidence",
+              "data": {
+                "sectionTitle": "成長・定着・収益性を分けて評価",
+                "title": "月次売上",
+                "unit": "架空単位",
+                "labels": [
+                  "M1",
+                  "M2",
+                  "M3",
+                  "M4",
+                  "M5"
+                ],
+                "values": [
+                  7.8,
+                  8.6,
+                  9.4,
+                  10.5,
+                  11.8
+                ],
+                "max": 14,
+                "ticks": [
+                  0,
+                  4,
+                  8,
+                  12
+                ]
+              }
+            },
+            {
+              "id": "retention",
+              "kind": "line-trend",
+              "role": "secondary",
+              "semanticLayer": "state",
+              "data": {
+                "title": "継続率と利用定着率",
+                "labels": [
+                  "M1",
+                  "M2",
+                  "M3",
+                  "M4",
+                  "M5"
+                ],
+                "max": 100,
+                "ticks": [
+                  0,
+                  50,
+                  100
+                ],
+                "series": [
+                  {
+                    "name": "継続率",
+                    "values": [
+                      82,
+                      84,
+                      85,
+                      86,
+                      86
+                    ]
+                  },
+                  {
+                    "name": "利用定着率",
+                    "values": [
+                      58,
+                      63,
+                      69,
+                      74,
+                      79
+                    ]
+                  }
+                ],
+                "summary": "利用定着は改善しているが、継続率への波及には時間差がある"
+              }
+            },
+            {
+              "id": "margin",
+              "kind": "diverging-bars",
+              "role": "secondary",
+              "semanticLayer": "impact",
+              "data": {
+                "title": "粗利増分と支援コスト",
+                "labels": [
+                  "M1",
+                  "M2",
+                  "M3",
+                  "M4",
+                  "M5"
+                ],
+                "positive": [
+                  0.8,
+                  1,
+                  1.2,
+                  1.5,
+                  1.9
+                ],
+                "negative": [
+                  -0.7,
+                  -0.8,
+                  -0.9,
+                  -1,
+                  -1.1
+                ],
+                "scale": 52,
+                "note": "M5は売上拡大が支援コスト増を上回る"
+              }
+            },
+            {
+              "id": "insights",
+              "kind": "insight-stack",
+              "role": "secondary",
+              "semanticLayer": "response",
+              "data": {
+                "title": "経営判断",
+                "items": [
+                  {
+                    "marker": "1",
+                    "title": "成長性",
+                    "facts": [
+                      "売上は5か月連続増加",
+                      "M5はM1比約1.5倍"
+                    ],
+                    "interpretation": "需要獲得の再現性を維持"
+                  },
+                  {
+                    "marker": "2",
+                    "title": "定着",
+                    "facts": [
+                      "利用定着率は21pt改善",
+                      "継続率は直近横ばい"
+                    ],
+                    "interpretation": "初期支援から継続利用への接続を強化",
+                    "accent": "red"
+                  },
+                  {
+                    "marker": "3",
+                    "title": "収益性",
+                    "facts": [
+                      "粗利増分が支援コストを上回る",
+                      "支援の標準化余地が残る"
+                    ],
+                    "interpretation": "高負荷顧客へ支援を集中"
+                  }
+                ]
+              }
+            }
+          ],
+          "integration": {
+            "mode": "shared-markers",
+            "readingOrder": [
+              "bar-trend",
+              "line-trend",
+              "diverging-bars",
+              "insight-stack"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "insight-rail",
+            "chart-grid",
+            "hero-plus-support"
+          ],
+          "selected": "chart-grid",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 12,
+          "usedFacts": 12,
+          "omittedFacts": []
+        }
+      }
+    ]
+  }
+}

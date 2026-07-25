@@ -1,0 +1,9 @@
+Consulting Slide Workbench is a public implementation kit generated from the
+Consulting Slide Pro public core.
+
+The repository does not bundle @oai/artifact-tool, Microsoft PowerPoint,
+Microsoft Office, fonts, or other third-party runtimes. Users are responsible
+for obtaining and using dependencies under their applicable terms.
+
+The synthetic examples contain fictional entities and fabricated values.
+

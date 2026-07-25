@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "consulting-slide-evidence-ledger/v1",
+  "deckLabel": "EVIDENCE LEDGER EXAMPLE",
+  "cases": [
+    {
+      "id": "revenue-growth",
+      "source": {
+        "label": "Source: evidence ledger example",
+        "text": "売上高は100億円から120億円へ増加した。販売数量の増加が寄与した。ただし、為替影響は開示されていない。",
+        "locator": "対象セクション"
+      },
+      "evidenceUnits": [
+        {
+          "id": "EV-001",
+          "kind": "fact",
+          "statement": "売上高は100億円から120億円へ増加した",
+          "quote": "売上高は100億円から120億円へ増加した",
+          "locator": "第1文",
+          "importance": "critical",
+          "exactValues": [
+            "100億円",
+            "120億円"
+          ],
+          "eligibleRelations": [
+            "comparison",
+            "numeric-bridge"
+          ]
+        },
+        {
+          "id": "EV-002",
+          "kind": "fact",
+          "statement": "販売数量の増加が寄与した",
+          "quote": "販売数量の増加が寄与した",
+          "locator": "第2文",
+          "importance": "major",
+          "eligibleRelations": [
+            "causality"
+          ]
+        },
+        {
+          "id": "EV-003",
+          "kind": "caveat",
+          "statement": "為替影響は開示されていない",
+          "quote": "為替影響は開示されていない",
+          "locator": "第3文",
+          "importance": "major"
+        },
+        {
+          "id": "EV-004",
+          "kind": "implication",
+          "statement": "売上成長の持続性を判断するには数量要因の継続性を確認する必要がある",
+          "importance": "critical",
+          "supports": [
+            "EV-001",
+            "EV-002"
+          ]
+        }
+      ],
+      "argumentMap": {
+        "decisionQuestion": "売上成長の要因と持続性をどう評価するか",
+        "topic": "売上成長と主要因",
+        "leadClaim": "売上高は増加し、販売数量が主要因として寄与した",
+        "leadEvidenceIds": [
+          "EV-001",
+          "EV-002"
+        ],
+        "caveatEvidenceIds": [
+          "EV-003"
+        ],
+        "unknownEvidenceIds": [],
+        "relationships": [
+          {
+            "id": "REL-001",
+            "type": "causality",
+            "statement": "販売数量の増加が売上増加へ寄与した",
+            "fromEvidenceIds": [
+              "EV-002"
+            ],
+            "toEvidenceIds": [
+              "EV-001"
+            ],
+            "evidenceIds": [
+              "EV-002"
+            ],
+            "basis": "explicit"
+          }
+        ]
+      }
+    }
+  ]
+}

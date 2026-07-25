@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "consulting-slide-public-interface/v1",
+  "prompt": {
+    "current": "prompt-a/v3.3",
+    "entry": "references/prompt-a-v3.3.md",
+    "base": "references/prompt-a-v3.2.txt",
+    "systemOverlay": "references/prompt-a-v3.3-blueprint-overlay.md",
+    "compatibility": {
+      "read": [
+        "prompt-a/v3.3"
+      ],
+      "emit": "prompt-a/v3.3",
+      "breakingChange": "Publish a new prompt major or minor version and retain the prior entry only for explicit compatibility use."
+    }
+  },
+  "schemas": {
+    "blueprint": {
+      "current": "consulting-slide-blueprint/v2",
+      "file": "references/slide-blueprint-v2.schema.json",
+      "read": [
+        "consulting-slide-blueprint/v1",
+        "consulting-slide-blueprint/v2"
+      ],
+      "emit": "consulting-slide-blueprint/v2",
+      "legacy": {
+        "version": "consulting-slide-blueprint/v1",
+        "file": "references/slide-blueprint-v1.schema.json",
+        "use": "Read compatibility only. Do not emit for new work."
+      }
+    },
+    "candidateSet": {
+      "current": "consulting-slide-candidate-set/v1",
+      "file": "references/slide-candidate-set-v1.schema.json",
+      "read": [
+        "consulting-slide-candidate-set/v1"
+      ],
+      "emit": "consulting-slide-candidate-set/v1"
+    },
+    "evidenceLedger": {
+      "current": "consulting-slide-evidence-ledger/v1",
+      "file": "references/evidence-ledger-v1.schema.json"
+    },
+    "evidencePacket": {
+      "current": "consulting-slide-evidence-packet/v1",
+      "file": "references/evidence-judge-packet-v1.schema.json"
+    },
+    "evidenceVerdict": {
+      "current": "consulting-slide-evidence-verdict/v1",
+      "file": "references/evidence-judge-verdict-v1.schema.json"
+    }
+  },
+  "boundaries": {
+    "prompt": [
+      "Decide the message, evidence-grounded relationship, and candidate semantic structures.",
+      "Do not decide coordinates, fonts, colors, or drawing instructions."
+    ],
+    "blueprint": [
+      "Carry semantic structure, component roles, source-grounded content, evidence trace, and the selected layout variant.",
+      "Do not carry pixel coordinates, font specifications, color values, or drawing instructions."
+    ],
+    "renderer": [
+      "Convert a valid blueprint into native editable PowerPoint objects.",
+      "Own coordinates, fonts, colors, design tokens, and drawing behavior."
+    ]
+  },
+  "conditions": {
+    "A": {
+      "name": "prompt-only",
+      "requires": [
+        "prompt-a/v3.3",
+        "general presentation runtime"
+      ],
+      "doesNotGuarantee": [
+        "deterministic PPTX",
+        "native editability",
+        "PowerPoint round-trip"
+      ]
+    },
+    "B": {
+      "name": "deterministic-generation",
+      "requires": [
+        "Condition A",
+        "consulting-slide-candidate-set/v1",
+        "consulting-slide-blueprint/v2",
+        "compound recipe builder"
+      ]
+    },
+    "C": {
+      "name": "verified-package",
+      "requires": [
+        "Condition B",
+        "independent Evidence Judge",
+        "geometry QA",
+        "automatic redesign or repair",
+        "package inspection",
+        "PowerPoint round-trip",
+        "Proof Pack"
+      ],
+      "claimRule": "Do not claim Condition C or a passed PowerPoint round-trip unless the desktop round-trip was actually performed."
+    }
+  },
+  "compatibilityPolicy": {
+    "additiveChange": "May remain in the current schema version only when existing valid documents remain valid and their meaning is unchanged.",
+    "breakingChange": "Requires a new schema version, validator support, migration notes, and regression evidence.",
+    "defaultOutput": "Always emit the current version declared by this interface.",
+    "legacyInput": "Accept only versions explicitly listed in a schema read array."
+  }
+}

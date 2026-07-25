@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "consulting-slide-blueprint/v2",
+  "deck": {
+    "deckLabel": "Synthetic public sample — layered-architecture-with-learning-loop",
+    "slides": [
+      {
+        "id": "synthetic-architecture",
+        "eyebrow": "SYNTHETIC SAMPLE",
+        "pageMarker": "01",
+        "topicTitle": "知識活用プラットフォーム",
+        "lead": "共通知識基盤を中心に、入力・判断・実行・学習を接続することで部門ごとの重複作業を減らす。",
+        "source": {
+          "label": "Synthetic public sample — fictional company and figures",
+          "note": "All entities and values are fabricated for schema and rendering demonstration."
+        },
+        "composition": {
+          "recipe": "layered-architecture-with-learning-loop",
+          "layoutVariant": "hub-and-spoke",
+          "components": [
+            {
+              "id": "value",
+              "kind": "value-band",
+              "role": "secondary",
+              "semanticLayer": "impact",
+              "data": {
+                "label": "提供価値",
+                "items": [
+                  {
+                    "title": "検索時間を短縮",
+                    "body": "必要な根拠へ一つの入口から到達"
+                  },
+                  {
+                    "title": "判断品質を統一",
+                    "body": "共通ルールと履歴でばらつきを抑制"
+                  },
+                  {
+                    "title": "再利用を促進",
+                    "body": "成果と改善知見を次の業務へ循環"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "core",
+              "kind": "system-core",
+              "role": "primary",
+              "semanticLayer": "mechanism",
+              "data": {
+                "sectionTitle": "価値・中核エンジン・基盤・学習を一体化",
+                "label": "中核エンジン",
+                "inputTitle": "業務からの入力",
+                "inputs": [
+                  {
+                    "title": "文書",
+                    "detail": "規程・報告・議事録"
+                  },
+                  {
+                    "title": "データ",
+                    "detail": "実績・KPI・利用履歴"
+                  },
+                  {
+                    "title": "フィードバック",
+                    "detail": "修正・承認・例外"
+                  }
+                ],
+                "coreTitle": "Knowledge Core",
+                "coreSubtitle": "検索・要約・根拠追跡",
+                "coreBody": "アクセス権と出典を保ったまま、業務に必要な情報を構造化する",
+                "outputTitle": "業務への出力",
+                "outputs": [
+                  "根拠付き回答",
+                  "判断材料と注意点",
+                  "再利用可能な業務部品"
+                ],
+                "outputFooter": "人が承認し、実行結果を学習ループへ戻す"
+              }
+            },
+            {
+              "id": "foundation",
+              "kind": "foundation-band",
+              "role": "supporting",
+              "semanticLayer": "governance",
+              "data": {
+                "label": "実装基盤",
+                "items": [
+                  {
+                    "title": "権限管理",
+                    "body": "利用者と用途に応じて制御"
+                  },
+                  {
+                    "title": "品質管理",
+                    "body": "出典・更新日・承認状態を保持"
+                  },
+                  {
+                    "title": "監査ログ",
+                    "body": "入力・判断・修正を追跡"
+                  },
+                  {
+                    "title": "共通API",
+                    "body": "既存業務ツールと接続"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "learning",
+              "kind": "learning-loop",
+              "role": "secondary",
+              "semanticLayer": "response",
+              "data": {
+                "label": "学習ループ",
+                "stages": [
+                  {
+                    "title": "利用",
+                    "date": "Step 1",
+                    "detail": "現場が業務で利用"
+                  },
+                  {
+                    "title": "評価",
+                    "date": "Step 2",
+                    "detail": "修正理由と結果を記録"
+                  },
+                  {
+                    "title": "改善",
+                    "date": "Step 3",
+                    "detail": "知識・ルール・部品を更新"
+                  }
+                ]
+              }
+            }
+          ],
+          "integration": {
+            "mode": "layer-flow",
+            "readingOrder": [
+              "value-band",
+              "system-core",
+              "foundation-band",
+              "learning-loop"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "layered",
+            "hub-and-spoke",
+            "left-to-right"
+          ],
+          "selected": "hub-and-spoke",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 12,
+          "usedFacts": 12,
+          "omittedFacts": []
+        }
+      }
+    ]
+  }
+}
