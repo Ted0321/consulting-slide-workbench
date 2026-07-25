@@ -5,6 +5,7 @@
 このリポジトリはCodex Skillの配布物ではありません。Prompt、Schema、PPTX生成コード、品質検査コード、合成サンプル、環境構築手順を提供します。
 
 Repository: <https://github.com/Ted0321/consulting-slide-workbench>
+解説記事: <https://x.com/kotetsu_0321/status/2080944349571903508>
 
 ## AIに構築させる
 
