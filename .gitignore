@@ -1,6 +1,17 @@
 local-workspace/
 outputs/
 .consulting-slide-pro-owner.json
+node_modules/
+coverage/
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
 *.log
 *.tmp
 .DS_Store
