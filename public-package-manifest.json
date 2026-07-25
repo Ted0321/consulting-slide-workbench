@@ -10,13 +10,13 @@
     },
     {
       "path": ".github/workflows/test.yml",
-      "sha256": "8827eb8aa60c8481347d07dcc1116cb07fc1df1cf930a857a3164be361f29895",
-      "bytes": 564
+      "sha256": "65379d20d22c10f6c841452485f134cbb3b4cb59247233f49ea50593a46287f2",
+      "bytes": 780
     },
     {
       "path": ".gitignore",
-      "sha256": "7cb34b1bdab85d33044d8e427c778e9106aaf2596058dec5f74ccaf9151a170f",
-      "bytes": 91
+      "sha256": "921ffe046b0b18539b06cf44614b79915ef3ae3cbe7c3186f8b783f9d69c45fc",
+      "bytes": 179
     },
     {
       "path": "benchmarks/starter-goldens/architecture/evaluation.json",
