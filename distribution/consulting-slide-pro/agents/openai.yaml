@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consulting Slide Pro"
+  short_description: "Turn raw business text into verified editable PPTX"
+  default_prompt: "Use $consulting-slide-pro to turn the attached source into a high-density, logically structured, editable PowerPoint and report the completed quality checks."

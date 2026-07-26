@@ -15,8 +15,8 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "921ffe046b0b18539b06cf44614b79915ef3ae3cbe7c3186f8b783f9d69c45fc",
-      "bytes": 179
+      "sha256": "940a2476db089e86f9793a3c19009748fbbc9dc99810d8542166c66513950b87",
+      "bytes": 185
     },
     {
       "path": "benchmarks/starter-goldens/architecture/evaluation.json",
@@ -104,6 +104,16 @@
       "bytes": 17446
     },
     {
+      "path": "distribution/consulting-slide-pro/agents/openai.yaml",
+      "sha256": "1234c8f0bc6d36dac6ac9b7b14550defff96a77adf556f4d2b88116dc3e8c786",
+      "bytes": 302
+    },
+    {
+      "path": "distribution/consulting-slide-pro/SKILL.md",
+      "sha256": "eff1ac1bd340dfc1f870e472b294b5fba6d62e489c9469d0deeeacd367aefc5b",
+      "bytes": 8142
+    },
+    {
       "path": "docs/ARCHITECTURE.md",
       "sha256": "494c2153b67ad5adc7258b2fac66a7bef819a69908ef8acf441a64f9c90fc7b4",
       "bytes": 1424
@@ -134,6 +144,11 @@
       "bytes": 1734
     },
     {
+      "path": "docs/SKILL-PACKAGING.md",
+      "sha256": "1822280b6404deb3a5baff7b05c92a8f5361d6332496cb1f3d4144b3d3d73b46",
+      "bytes": 2976
+    },
+    {
       "path": "docs/TROUBLESHOOTING.md",
       "sha256": "862595a2d238b8279015ebfe37e705091a9352d1b7107ee79c6f59c642c143a4",
       "bytes": 1534
@@ -145,8 +160,8 @@
     },
     {
       "path": "examples/create-synthetic-blueprints.mjs",
-      "sha256": "803aeea5e11a7dd62c64250eb4e0dfcc7ef298a7eb3ca2132db6ab34eb021ebe",
-      "bytes": 16542
+      "sha256": "0085157d50e4b9bf2a63e2b51c7736d5f08b5c537d30ad5baa99b478058600b8",
+      "bytes": 19164
     },
     {
       "path": "examples/evidence-ledger.example.json",
@@ -162,6 +177,11 @@
       "path": "examples/synthetic-architecture.blueprint.json",
       "sha256": "f1a26f75042fba48fad01b94d0f1ffa8a949ec2f530786efa64aa466428467c6",
       "bytes": 5619
+    },
+    {
+      "path": "examples/synthetic-comparison.blueprint.json",
+      "sha256": "8210cf79438abe0a1f949b65ff0f3ae9410aeb4e37588fbab952d6038e6c8a90",
+      "bytes": 4416
     },
     {
       "path": "examples/synthetic-dashboard.blueprint.json",
@@ -205,8 +225,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "f62986a5e0ff00b5ec1dc6d0ce5d4d8fb777c513a2670b4e903652429f36ad3b",
-      "bytes": 7995
+      "sha256": "5da6e781715cbdab9c7a1f2363f3d4efe6d44972fe55ed73f4ecd5bd65f1f3be",
+      "bytes": 8930
     },
     {
       "path": "references/adaptive-selection.md",
@@ -332,6 +352,16 @@
       "path": "scripts/build-pptx.mjs",
       "sha256": "51277b9d11484ec6bc9fccd424dc5c6680819db2cb9853322ba55a653a5916f8",
       "bytes": 5009
+    },
+    {
+      "path": "scripts/build-skill-package.mjs",
+      "sha256": "c20e2e41d907df9251ceb1686d1fe3f8e5c87490ce589f2dc8bb2f874ea70229",
+      "bytes": 7700
+    },
+    {
+      "path": "scripts/build-skill-release.ps1",
+      "sha256": "da893597073ce76a13fe11132a6444669fd2b7217435cd95fe7449ea41036697",
+      "bytes": 1120
     },
     {
       "path": "scripts/deck-layout-diversity.test.mjs",
@@ -465,8 +495,8 @@
     },
     {
       "path": "scripts/public-scan.mjs",
-      "sha256": "14b4c27410bde1dc849976108659203ce574ac9393ed669ca8031578293f2981",
-      "bytes": 3005
+      "sha256": "3afba6670afc77f22faa647b03f90a2f92dc5d21ebf5370962d913e85fcb83c0",
+      "bytes": 3015
     },
     {
       "path": "scripts/qa/geometry.mjs",
@@ -534,6 +564,11 @@
       "bytes": 3611
     },
     {
+      "path": "scripts/skill-package.test.mjs",
+      "sha256": "1b129c49ac6a05ccc3772f9a75b7c9c1efe80199d1e95e20a6aee4eca76a253f",
+      "bytes": 3096
+    },
+    {
       "path": "scripts/smoke.mjs",
       "sha256": "a14cdf9b40cfcde31f07a9ade7477e91a0e3e96fe0bd6b0faa7f4c4e0ed4a3a9",
       "bytes": 2658
@@ -550,8 +585,8 @@
     },
     {
       "path": "scripts/update-public-package-manifest.mjs",
-      "sha256": "02ca48de940a61c9dac1d9f0eb8c77c4ee81f390599c1dae0d4c10897ec9a7ae",
-      "bytes": 2959
+      "sha256": "7bedc700e013ec5d4f31cacb1b19a36a0a335bab9b2c1c434101e51faaf47978",
+      "bytes": 2969
     },
     {
       "path": "scripts/validate-blueprint.mjs",
@@ -572,6 +607,11 @@
       "path": "scripts/workbench-tools.test.mjs",
       "sha256": "98fbbd328220256dc22d3c9b097dc2c4ea0bb9018d359f17a3f69b7457f9b9f0",
       "bytes": 3061
+    },
+    {
+      "path": "skill-package-map.json",
+      "sha256": "4a964587dab2e1fb006168b5b03376064d59e5b2bb9a31e8434543fd59d71ed9",
+      "bytes": 1695
     }
   ]
 }

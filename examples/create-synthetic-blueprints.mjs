@@ -426,6 +426,77 @@ const samples = {
         }
       }
     ]
+  }),
+  "synthetic-comparison.blueprint.json": slide({
+    id: "synthetic-comparison",
+    topicTitle: "顧客対応基盤の選択肢評価",
+    lead: "標準化と運用負荷のバランスから、段階導入型クラウド案を優先する。",
+    recipe: "comparison-matrix-with-decision",
+    layoutVariant: "option-scorecards",
+    candidates: ["criteria-bands", "decision-rail", "option-scorecards"],
+    integration: {
+      mode: "shared-axis",
+      readingOrder: ["comparison-matrix", "decision-summary"]
+    },
+    components: [
+      {
+        id: "comparison",
+        kind: "comparison-matrix",
+        role: "primary",
+        semanticLayer: "evidence",
+        data: {
+          title: "3案を共通の評価軸で比較",
+          axisLabel: "評価観点",
+          rowLabels: ["導入速度", "初期負担", "拡張性", "運用統制"],
+          columns: [
+            {
+              title: "全面刷新",
+              verdict: "効果大・負担大",
+              rows: ["長い", "大きい", "高い", "一括移行リスク"]
+            },
+            {
+              title: "段階導入",
+              verdict: "推奨",
+              rows: ["短い", "中程度", "高い", "段階ゲートで管理"]
+            },
+            {
+              title: "現行延命",
+              verdict: "短期限定",
+              rows: ["最短", "小さい", "低い", "複雑性が残る"]
+            }
+          ],
+          footer: "短期の移行確実性と中長期の拡張性を同時に満たす案を優先する。"
+        }
+      },
+      {
+        id: "decision",
+        kind: "decision-summary",
+        role: "secondary",
+        semanticLayer: "response",
+        data: {
+          title: "推奨判断と実行条件",
+          items: [
+            {
+              label: "段階導入を採用",
+              action: "標準業務から順に移行",
+              rationale: "早期効果と移行リスク抑制を両立する"
+            },
+            {
+              label: "移行ゲートを設定",
+              action: "品質・利用率・運用負荷を確認",
+              rationale: "次段階へ進む条件を事前に固定する"
+            },
+            {
+              label: "延命範囲を限定",
+              action: "現行基盤は例外業務だけに残す",
+              rationale: "二重運用の長期化を防ぐ",
+              accent: "red"
+            }
+          ],
+          conclusion: "推奨案｜段階導入を基本とし、各ゲートの合格後に対象業務を拡大する。"
+        }
+      }
+    ]
   })
 };
 

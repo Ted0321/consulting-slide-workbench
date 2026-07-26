@@ -9,6 +9,7 @@ const ROOT = path.resolve(HERE, "..");
 const MANIFEST_PATH = path.join(ROOT, "public-package-manifest.json");
 const EXCLUDED_DIRECTORIES = new Set([
   ".git",
+  "dist",
   "local-workspace",
   "node_modules",
   "outputs",

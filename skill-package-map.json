@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "consulting-slide-pro-skill-package-map/v1",
+  "package": {
+    "name": "consulting-slide-pro",
+    "defaultVersion": "0.1.0-beta"
+  },
+  "entries": [
+    {
+      "type": "file",
+      "source": "distribution/consulting-slide-pro/SKILL.md",
+      "target": "SKILL.md",
+      "purpose": "skill-entrypoint"
+    },
+    {
+      "type": "directory",
+      "source": "distribution/consulting-slide-pro/agents",
+      "target": "agents",
+      "purpose": "skill-ui-metadata"
+    },
+    {
+      "type": "directory",
+      "source": "references",
+      "target": "references",
+      "purpose": "prompt-schema-and-quality-contracts"
+    },
+    {
+      "type": "directory",
+      "source": "scripts",
+      "target": "scripts",
+      "purpose": "generation-and-qa-runtime",
+      "excludeBasenames": [
+        "build-skill-package.mjs",
+        "build-skill-release.ps1",
+        "public-scan.mjs",
+        "update-public-package-manifest.mjs"
+      ],
+      "excludePrefixes": [
+        "qa/tests/"
+      ],
+      "excludeSuffixes": [
+        ".test.mjs"
+      ]
+    },
+    {
+      "type": "directory",
+      "source": "examples",
+      "target": "examples",
+      "purpose": "synthetic-contract-and-smoke-examples"
+    },
+    {
+      "type": "file",
+      "source": "LICENSE",
+      "target": "LICENSE",
+      "purpose": "license"
+    },
+    {
+      "type": "file",
+      "source": "NOTICE",
+      "target": "NOTICE",
+      "purpose": "third-party-notice"
+    }
+  ],
+  "excludedFromSkill": [
+    "benchmarks/starter-goldens",
+    "docs",
+    "local-workspace",
+    "README.md",
+    "IMPLEMENTATION_PROMPT.md",
+    "PUBLICATION-CHECKLIST.md",
+    "public-package-manifest.json"
+  ]
+}

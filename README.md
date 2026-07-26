@@ -2,9 +2,29 @@
 
 自分のPC上に、情報量が多く、論理構造が整理され、PowerPointで編集できるビジネススライド生成環境を構築するための公開実装キットです。
 
-このリポジトリはCodex Skillの配布物ではありません。Prompt、Schema、PPTX生成コード、品質検査コード、合成サンプル、環境構築手順を提供します。
+リポジトリ直下はCodex Skillフォルダではありません。Prompt、Schema、PPTX生成コード、品質検査コード、合成サンプル、環境構築手順を公開コアとして管理し、配布用Skillをここから機械生成します。
 
 Repository: <https://github.com/Ted0321/consulting-slide-workbench>
+
+## Codex Skillベータ
+
+公開コアから`consulting-slide-pro` Skillを生成できます。Skill本体へは実行に必要なPrompt、Schema、生成コード、QA、合成サンプルだけを含め、Starter Golden、公開サイト用ドキュメント、内部ベンチマークは含めません。
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-skill-release.ps1 -Version 0.1.0-beta
+```
+
+生成先:
+
+```text
+dist/consulting-slide-pro-v0.1.0-beta/
+├─ consulting-slide-pro/
+├─ consulting-slide-pro-v0.1.0-beta.zip
+├─ consulting-slide-pro-v0.1.0-beta.zip.sha256
+└─ release-manifest.json
+```
+
+展開した`consulting-slide-pro`フォルダをCodexのSkillsディレクトリへ配置します。詳細な収録境界と検証方法は[Skill packaging](docs/SKILL-PACKAGING.md)を参照してください。
 
 ## AIに構築させる
 

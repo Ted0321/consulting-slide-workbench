@@ -3,6 +3,7 @@ outputs/
 .consulting-slide-pro-owner.json
 node_modules/
 coverage/
+dist/
 .env
 .env.*
 !.env.example

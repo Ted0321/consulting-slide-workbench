@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 const SELF = path.resolve(fileURLToPath(import.meta.url));
 const SKIP_DIRECTORIES = new Set([
   ".git",
+  "dist",
   "local-workspace",
   "node_modules",
   "outputs",
