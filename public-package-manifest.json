@@ -115,8 +115,8 @@
     },
     {
       "path": "docs/COMPATIBILITY.md",
-      "sha256": "02c7dd79f4554e27d69c7fb9cdea52f21b7a3525f9ed90d6b0b6bd1bc04ed964",
-      "bytes": 1927
+      "sha256": "95556827416d8b31ba58d63fecf8c5c2a2d9318469f1739cfe69c8947bcfc59f",
+      "bytes": 2567
     },
     {
       "path": "docs/CUSTOMIZATION.md",
@@ -129,6 +129,11 @@
       "bytes": 1442
     },
     {
+      "path": "docs/PORTABLE-ARTIFACT-TOOL.md",
+      "sha256": "71dd75af21dae3ccacaa9d08fd72d8479a4d5d0832dd899a2b0b3a43a6679e78",
+      "bytes": 9964
+    },
+    {
       "path": "docs/QUALITY-GATES.md",
       "sha256": "34c7a6efef19d7ea80faa1d466565df2e9e7eb969df7fdab123d295aa9923457",
       "bytes": 1734
@@ -137,6 +142,11 @@
       "path": "docs/TROUBLESHOOTING.md",
       "sha256": "862595a2d238b8279015ebfe37e705091a9352d1b7107ee79c6f59c642c143a4",
       "bytes": 1534
+    },
+    {
+      "path": "examples/ai-agent-adoption-proposal.blueprint.json",
+      "sha256": "e2a926e41955692ac024a96094f57b2f6a3e7eaa84af4501e709972ef869e62a",
+      "bytes": 23893
     },
     {
       "path": "examples/create-evidence-verdict-fixture.mjs",
@@ -205,8 +215,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "f62986a5e0ff00b5ec1dc6d0ce5d4d8fb777c513a2670b4e903652429f36ad3b",
-      "bytes": 7995
+      "sha256": "764ab27a9b21dd2eb4a0cf56dfd822f660f961c8955380f88aef65f5679e7dfe",
+      "bytes": 8607
     },
     {
       "path": "references/adaptive-selection.md",
@@ -404,6 +414,11 @@
       "bytes": 7366
     },
     {
+      "path": "scripts/lib/portable-artifact-tool.mjs",
+      "sha256": "845997f9d4befbfb3d3855a8a6df626a5ec4812defdc228b423f8d0ba293855e",
+      "bytes": 16590
+    },
+    {
       "path": "scripts/lib/primitives.mjs",
       "sha256": "d894834af25f9e60cfef7be967a38e50a4a36e00107511c154d874c37ed95690",
       "bytes": 5343
@@ -415,8 +430,8 @@
     },
     {
       "path": "scripts/lib/runtime.mjs",
-      "sha256": "7b820367e420d8ef806f8b631af70e9844582c22cb20d48b0ec2a05b1a1e1175",
-      "bytes": 9596
+      "sha256": "a82ec5bf057cfd1217f0690aad8078ef53289275d8122d9190085ecd4311c394",
+      "bytes": 9737
     },
     {
       "path": "scripts/lib/spatial-fit.mjs",
@@ -434,6 +449,11 @@
       "bytes": 2329
     },
     {
+      "path": "scripts/portable-artifact-tool.test.mjs",
+      "sha256": "78bb6aa7afc55ac362b44f9ab6165357ee6ef928b3a2933d07c8290771c1bae3",
+      "bytes": 2010
+    },
+    {
       "path": "scripts/powerpoint-render.ps1",
       "sha256": "268e61438e1ff2e3e6482d10bc7857afeb5103f06fd3af746fa3fbbc56c61650",
       "bytes": 4646
@@ -445,8 +465,8 @@
     },
     {
       "path": "scripts/preflight.test.mjs",
-      "sha256": "49624e62a87d8e7c96642760b04c65065400eeb610004ee86e65af94509f0273",
-      "bytes": 4861
+      "sha256": "9cd6fef6c13fb07c762ccfa18a277c4b2fa8491c1b57ace85db8f0bb50d4f468",
+      "bytes": 4898
     },
     {
       "path": "scripts/prepare-evidence-judge.mjs",
@@ -520,8 +540,8 @@
     },
     {
       "path": "scripts/runtime.test.mjs",
-      "sha256": "b9fc279cfae327ccad339fa10599f17e7451de792677bcbf9db2248e99e47853",
-      "bytes": 4305
+      "sha256": "6fe4922d08c3fc06397dd52bdbe3df3bdea3387a2c59665e2c0ebecbac6589e1",
+      "bytes": 4342
     },
     {
       "path": "scripts/score-artifact.mjs",
