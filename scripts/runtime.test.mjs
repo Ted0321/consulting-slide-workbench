@@ -67,7 +67,7 @@ test("missing Artifact Tool returns actionable configuration guidance", async (c
   context.after(() => fs.rm(parent, { recursive: true, force: true }));
   await assert.rejects(
     resolveArtifactTool({
-      env: {},
+      env: { DISABLE_PORTABLE_ARTIFACT_TOOL: "1" },
       execPath: path.join(parent, "node", "bin", "node"),
     }),
     (error) => {

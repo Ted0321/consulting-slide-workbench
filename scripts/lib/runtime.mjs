@@ -40,6 +40,9 @@ export function artifactToolCandidates({
     env.CODEX_NODE_MODULES ? path.join(path.resolve(env.CODEX_NODE_MODULES), moduleRelativePath) : null,
     path.join(executableDir, "node_modules", moduleRelativePath),
     path.resolve(executableDir, "..", "node_modules", moduleRelativePath),
+    env.DISABLE_PORTABLE_ARTIFACT_TOOL === "1"
+      ? null
+      : fileURLToPath(new URL("./portable-artifact-tool.mjs", import.meta.url)),
   ].filter((candidate, index, values) => candidate && values.indexOf(candidate) === index);
 }
 

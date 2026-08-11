@@ -6,11 +6,13 @@ Prompt A v3.3 and the JSON Schema contracts can be used by any agent capable of 
 
 ## Reference Track
 
-The bundled JavaScript implementation uses `@oai/artifact-tool` to create native editable PowerPoint objects. Use this track when `node scripts/doctor.mjs` reports that the module is available.
+The bundled JavaScript implementation uses the external `@oai/artifact-tool` when available and otherwise falls back to the bundled portable compatibility runtime. Both expose the small API surface used by the renderer and create native editable PowerPoint objects. Use this track when `node scripts/doctor.mjs` reports that the module is available.
 
-The repository does not distribute the module itself.
+The repository does not distribute the external OpenAI module itself. It does distribute a dependency-free compatibility runtime for environments where that module cannot be obtained. The fallback writes editable DrawingML shapes and text, layout JSON, and a structural PNG preview. Its PNG preview intentionally shows geometry and color only; use PowerPoint or a compatible office renderer for authoritative text rendering.
 
 In Codex Desktop, use workspace dependency discovery to obtain the bundled Node.js executable and Node modules directory, set `CODEX_NODE_MODULES` for the current process, and re-run the doctor before concluding that a port is required.
+
+Set `DISABLE_PORTABLE_ARTIFACT_TOOL=1` to disable the fallback when diagnosing an external module installation.
 
 ## Porting Track
 

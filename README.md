@@ -46,18 +46,18 @@ Goldenは生成後の任意QAです。該当するGoldenがなくてもPPTX生�
 
 | トラック | 実装方法 | 保証範囲 |
 |---|---|---|
-| Reference Track | Codex環境から利用できる`@oai/artifact-tool`を使う | 同梱BuilderとQAをそのまま利用 |
+| Reference Track | Codex環境から利用できる`@oai/artifact-tool`、または同梱のportable compatibility runtimeを使う | 同梱BuilderとQAをそのまま利用 |
 | Porting Track | 利用可能なPPTXライブラリへrenderer境界を移植する | Prompt・Schema・QA契約を維持し、品質を再検証 |
 
-PromptとSchemaはMarkdownとJSONを読めるAIで利用できます。現在のネイティブPPTX生成コードには`@oai/artifact-tool`が必要です。Windows PowerPointでの最終往復検査には、対話可能なWindowsデスクトップとPowerPointが必要です。
+PromptとSchemaはMarkdownとJSONを読めるAIで利用できます。Builderは最初に外部の`@oai/artifact-tool`を探索し、見つからない場合は同梱のportable compatibility runtimeを使います。このruntimeは編集可能なネイティブ図形のPPTX、構造確認用PNG、layout JSONを生成します。外部runtimeだけを検証したい場合は`DISABLE_PORTABLE_ARTIFACT_TOOL=1`を設定してください。Windows PowerPointでの最終往復検査には、対話可能なWindowsデスクトップとPowerPointが必要です。
 
 詳しくは[環境と互換性](docs/COMPATIBILITY.md)を参照してください。
 
-### CodexでArtifact Toolが見つからない場合
+### Codexで外部Artifact Toolが見つからない場合
 
 Codex Desktopでは、Portingへ進む前に同梱ワークスペース依存関係を取得してください。`load_workspace_dependencies`または同等の機能が返したNode.js実行ファイルとNode modulesディレクトリを使い、現在のプロセスへ`CODEX_NODE_MODULES`を設定して`doctor.mjs`を再実行します。
 
-個人PCの絶対パスを推測・ハードコードしないでください。同梱ランタイムを明示してもArtifact Toolを利用できない場合だけ、Porting Trackへ進みます。詳しい探索順は[環境](docs/ENVIRONMENT.md)を参照してください。
+個人PCの絶対パスを推測・ハードコードしないでください。外部runtimeがなくても通常はportable compatibility runtimeへ自動的にフォールバックします。外部runtimeと同等のPNG文字描画やPowerPoint忠実度が必要な場合は、同梱runtimeを明示しても外部Artifact Toolを利用できない場合だけPorting Trackへ進みます。詳しい探索順は[環境](docs/ENVIRONMENT.md)を参照してください。
 
 ## 手動クイックスタート
 
@@ -123,6 +123,7 @@ node scripts/evaluate-golden-regression.mjs --registry benchmarks/starter-golden
 - [アーキテクチャ](docs/ARCHITECTURE.md)
 - [環境構築](docs/BUILD-YOUR-OWN.md)
 - [環境と互換性](docs/COMPATIBILITY.md)
+- [Portable Artifact Tool運用ガイド](docs/PORTABLE-ARTIFACT-TOOL.md)
 - [品質ゲート](docs/QUALITY-GATES.md)
 - [カスタマイズ](docs/CUSTOMIZATION.md)
 - [トラブルシューティング](docs/TROUBLESHOOTING.md)

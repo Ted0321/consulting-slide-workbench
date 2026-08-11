@@ -77,7 +77,7 @@ test("preflight exposes a clear required error when Artifact Tool is unavailable
   context.after(() => fs.rm(parent, { recursive: true, force: true }));
   const report = await runPreflight({
     outDir: path.join(parent, "new-output"),
-    env: {},
+    env: { DISABLE_PORTABLE_ARTIFACT_TOOL: "1" },
     execPath: path.join(parent, "node", "bin", "node"),
     nodeVersion: "20.0.0",
     platform: "linux",

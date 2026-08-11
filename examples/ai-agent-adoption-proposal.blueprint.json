@@ -1,0 +1,663 @@
+{
+  "schemaVersion": "consulting-slide-blueprint/v2",
+  "deck": {
+    "deckLabel": "AIエージェント導入提案書 — synthetic proposal",
+    "slides": [
+      {
+        "id": "proposal-overview",
+        "eyebrow": "AI AGENT ADOPTION PROPOSAL",
+        "pageMarker": "01",
+        "topicTitle": "AIエージェント導入の提案骨子",
+        "lead": "定型業務を「人が処理する」から「AIが実行し、人が監督する」へ転換し、90日で効果と統制可能性を検証する。",
+        "source": {
+          "label": "提案用仮説（要ヒアリング・PoCで検証）",
+          "note": "数値は意思決定のたたき台として設定した架空の目標値。実績データではない。"
+        },
+        "composition": {
+          "recipe": "layered-architecture-with-learning-loop",
+          "layoutVariant": "hub-and-spoke",
+          "components": [
+            {
+              "id": "value",
+              "kind": "value-band",
+              "role": "secondary",
+              "semanticLayer": "impact",
+              "data": {
+                "label": "提供価値",
+                "items": [
+                  {
+                    "title": "処理時間を削減",
+                    "body": "調査・転記・初稿作成を自動化"
+                  },
+                  {
+                    "title": "品質を標準化",
+                    "body": "根拠・手順・承認点を共通化"
+                  },
+                  {
+                    "title": "人材を高付加価値化",
+                    "body": "例外判断と顧客対応へ集中"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "core",
+              "kind": "system-core",
+              "role": "primary",
+              "semanticLayer": "mechanism",
+              "data": {
+                "sectionTitle": "価値・実行エンジン・統制基盤を一体設計",
+                "label": "実行エンジン",
+                "inputTitle": "業務からの入力",
+                "inputs": [
+                  {
+                    "title": "依頼",
+                    "detail": "メール・フォーム・チケット"
+                  },
+                  {
+                    "title": "知識",
+                    "detail": "規程・FAQ・過去案件"
+                  },
+                  {
+                    "title": "システム",
+                    "detail": "CRM・ERP・文書管理"
+                  }
+                ],
+                "coreTitle": "AI Agent Core",
+                "coreSubtitle": "計画・ツール実行・検証",
+                "coreBody": "権限と承認ルールの範囲内でタスクを分解し、既存システムを操作する",
+                "outputTitle": "業務への出力",
+                "outputs": [
+                  "根拠付き回答・初稿",
+                  "システム更新・通知",
+                  "実行履歴・例外アラート"
+                ],
+                "outputFooter": "高リスク判断は人が承認し、結果を改善バックログへ戻す"
+              }
+            },
+            {
+              "id": "foundation",
+              "kind": "foundation-band",
+              "role": "supporting",
+              "semanticLayer": "governance",
+              "data": {
+                "label": "実装基盤",
+                "items": [
+                  {
+                    "title": "ID・権限",
+                    "body": "最小権限と職務分離"
+                  },
+                  {
+                    "title": "品質ゲート",
+                    "body": "根拠・信頼度・禁止事項"
+                  },
+                  {
+                    "title": "監査ログ",
+                    "body": "入力・実行・承認を追跡"
+                  },
+                  {
+                    "title": "接続基盤",
+                    "body": "既存APIと安全に連携"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "learning",
+              "kind": "learning-loop",
+              "role": "secondary",
+              "semanticLayer": "response",
+              "data": {
+                "label": "学習ループ",
+                "stages": [
+                  {
+                    "title": "実行",
+                    "date": "Step 1",
+                    "detail": "限定業務でエージェントが処理"
+                  },
+                  {
+                    "title": "評価",
+                    "date": "Step 2",
+                    "detail": "品質・時間・例外を記録"
+                  },
+                  {
+                    "title": "改善",
+                    "date": "Step 3",
+                    "detail": "指示・知識・統制を更新"
+                  }
+                ]
+              }
+            }
+          ],
+          "integration": {
+            "mode": "layer-flow",
+            "readingOrder": [
+              "value-band",
+              "system-core",
+              "foundation-band",
+              "learning-loop"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "layered",
+            "hub-and-spoke",
+            "left-to-right"
+          ],
+          "selected": "hub-and-spoke",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 10,
+          "usedFacts": 10,
+          "omittedFacts": []
+        }
+      },
+      {
+        "id": "priority-use-case",
+        "eyebrow": "AI AGENT ADOPTION PROPOSAL",
+        "pageMarker": "02",
+        "topicTitle": "優先ユースケース：営業提案準備",
+        "lead": "情報収集から初稿作成までをエージェントが横断し、営業は顧客仮説の磨き込みと最終承認に集中する。",
+        "source": {
+          "label": "提案用仮説（要ヒアリング・PoCで検証）",
+          "note": "数値は意思決定のたたき台として設定した架空の目標値。実績データではない。"
+        },
+        "composition": {
+          "recipe": "process-flow-with-governance",
+          "layoutVariant": "swimlane",
+          "components": [
+            {
+              "id": "process",
+              "kind": "process-flow",
+              "role": "primary",
+              "semanticLayer": "mechanism",
+              "data": {
+                "title": "4段階で提案準備を半自動化",
+                "stages": [
+                  {
+                    "title": "依頼受付",
+                    "detail": "顧客・商談・期限を確認",
+                    "outputs": [
+                      "不足情報を照会",
+                      "案件IDを採番"
+                    ]
+                  },
+                  {
+                    "title": "情報収集",
+                    "detail": "社内外の許可済み情報を検索",
+                    "outputs": [
+                      "出典付き要約",
+                      "類似事例を抽出"
+                    ]
+                  },
+                  {
+                    "title": "初稿生成",
+                    "detail": "論点・構成・次アクションを作成",
+                    "outputs": [
+                      "提案骨子を生成",
+                      "不確実箇所を明示"
+                    ]
+                  },
+                  {
+                    "title": "人の承認",
+                    "detail": "営業が妥当性と表現を確認",
+                    "outputs": [
+                      "顧客向けに確定",
+                      "修正理由を記録"
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "governance",
+              "kind": "governance-loop",
+              "role": "secondary",
+              "semanticLayer": "governance",
+              "data": {
+                "title": "統制と継続改善",
+                "stages": [
+                  {
+                    "title": "日次監視",
+                    "detail": "失敗・権限逸脱・機密検知を確認"
+                  },
+                  {
+                    "title": "週次評価",
+                    "detail": "採用率・修正率・時間削減を分析"
+                  },
+                  {
+                    "title": "月次更新",
+                    "detail": "承認済みの知識とルールだけ反映"
+                  }
+                ],
+                "note": "外部送信、価格決定、契約表現は必ず人の承認を経る。"
+              }
+            },
+            {
+              "id": "decision",
+              "kind": "decision-summary",
+              "role": "secondary",
+              "semanticLayer": "response",
+              "data": {
+                "title": "自律度の判断基準",
+                "items": [
+                  {
+                    "label": "低リスク",
+                    "action": "自動実行",
+                    "rationale": "社内検索・下書き・分類"
+                  },
+                  {
+                    "label": "中リスク",
+                    "action": "実行前に確認",
+                    "rationale": "顧客向け表現・CRM更新",
+                    "accent": "red"
+                  },
+                  {
+                    "label": "高リスク",
+                    "action": "人が判断",
+                    "rationale": "価格・契約・対外送信"
+                  }
+                ],
+                "conclusion": "自律度は業務リスクで段階化し、精度だけでなく統制可能性を導入条件とする。"
+              }
+            }
+          ],
+          "integration": {
+            "mode": "phase-alignment",
+            "readingOrder": [
+              "process-flow",
+              "governance-loop",
+              "decision-summary"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "governance-rail",
+            "swimlane",
+            "stage-gates"
+          ],
+          "selected": "swimlane",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 10,
+          "usedFacts": 10,
+          "omittedFacts": []
+        }
+      },
+      {
+        "id": "ninety-day-roadmap",
+        "eyebrow": "AI AGENT ADOPTION PROPOSAL",
+        "pageMarker": "03",
+        "topicTitle": "90日PoCから段階的に定着",
+        "lead": "対象業務・利用者・権限を限定して開始し、効果・品質・統制の3ゲートを通過した場合のみ対象を拡大する。",
+        "source": {
+          "label": "提案用仮説（要ヒアリング・PoCで検証）",
+          "note": "数値は意思決定のたたき台として設定した架空の目標値。実績データではない。"
+        },
+        "composition": {
+          "recipe": "roadmap-with-execution-lanes",
+          "layoutVariant": "stacked",
+          "components": [
+            {
+              "id": "roadmap",
+              "kind": "milestone-roadmap",
+              "role": "primary",
+              "semanticLayer": "target",
+              "data": {
+                "title": "3フェーズで価値検証から運用移管へ",
+                "milestones": [
+                  {
+                    "label": "Day 0–30｜設計",
+                    "title": "業務と統制を固定",
+                    "detail": "対象プロセス、基準時間、データ接続、禁止事項、承認点を定義。代表20案件でオフライン評価する。"
+                  },
+                  {
+                    "label": "Day 31–60｜限定運用",
+                    "title": "10–20名で実地検証",
+                    "detail": "実業務で時間削減、初稿採用率、重大エラー、例外率を計測し、週次で改善する。"
+                  },
+                  {
+                    "label": "Day 61–90｜移管判断",
+                    "title": "再現性と運営力を確認",
+                    "detail": "効果の再現性、監査可能性、現場定着、運用負荷を評価し、拡大・継続改善・停止を決定する。"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lanes",
+              "kind": "execution-lanes",
+              "role": "secondary",
+              "semanticLayer": "governance",
+              "data": {
+                "title": "実行レーンとフェーズ移行条件",
+                "rows": [
+                  {
+                    "label": "プロダクト",
+                    "steps": [
+                      "最小構成を実装",
+                      "実業務で改善",
+                      "標準部品として整備"
+                    ]
+                  },
+                  {
+                    "label": "現場・変革",
+                    "content": "業務観察・教育  ｜  チャンピオン伴走  ｜  SOPと問い合わせ窓口を移管"
+                  },
+                  {
+                    "label": "判定ゲート",
+                    "content": "オフライン品質達成  ｜  重大事故ゼロ  ｜  効果・統制・定着を合同承認"
+                  }
+                ]
+              }
+            }
+          ],
+          "integration": {
+            "mode": "phase-alignment",
+            "readingOrder": [
+              "milestone-roadmap",
+              "execution-lanes"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "stacked",
+            "matrix",
+            "vertical-spine"
+          ],
+          "selected": "stacked",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 10,
+          "usedFacts": 10,
+          "omittedFacts": []
+        }
+      },
+      {
+        "id": "success-metrics",
+        "eyebrow": "AI AGENT ADOPTION PROPOSAL",
+        "pageMarker": "04",
+        "topicTitle": "PoC成功基準とモニタリング",
+        "lead": "時間削減だけでなく、品質・統制・定着を同時に測定し、単一KPIの達成による拙速な拡大を防ぐ。",
+        "source": {
+          "label": "提案用仮説（要ヒアリング・PoCで検証）",
+          "note": "数値は意思決定のたたき台として設定した架空の目標値。実績データではない。"
+        },
+        "composition": {
+          "recipe": "small-multiple-dashboard-with-insights",
+          "layoutVariant": "chart-grid",
+          "components": [
+            {
+              "id": "revenue",
+              "kind": "bar-trend",
+              "role": "primary",
+              "semanticLayer": "evidence",
+              "data": {
+                "sectionTitle": "効果・品質・定着を同一画面で評価",
+                "title": "案件あたり準備時間（分）",
+                "unit": "目標値",
+                "labels": [
+                  "現状",
+                  "W2",
+                  "W4",
+                  "W8",
+                  "W12"
+                ],
+                "values": [
+                  120,
+                  105,
+                  85,
+                  70,
+                  60
+                ],
+                "max": 140,
+                "ticks": [
+                  0,
+                  40,
+                  80,
+                  120
+                ]
+              }
+            },
+            {
+              "id": "retention",
+              "kind": "line-trend",
+              "role": "secondary",
+              "semanticLayer": "state",
+              "data": {
+                "title": "初稿採用率と根拠付与率",
+                "labels": [
+                  "W2",
+                  "W4",
+                  "W6",
+                  "W8",
+                  "W12"
+                ],
+                "max": 100,
+                "ticks": [
+                  0,
+                  50,
+                  100
+                ],
+                "series": [
+                  {
+                    "name": "初稿採用率",
+                    "values": [
+                      45,
+                      58,
+                      68,
+                      74,
+                      80
+                    ]
+                  },
+                  {
+                    "name": "根拠付与率",
+                    "values": [
+                      78,
+                      88,
+                      94,
+                      97,
+                      98
+                    ]
+                  }
+                ],
+                "summary": "W12に初稿採用率80%、根拠付与率98%を目指す"
+              }
+            },
+            {
+              "id": "margin",
+              "kind": "diverging-bars",
+              "role": "secondary",
+              "semanticLayer": "impact",
+              "data": {
+                "title": "削減時間と運用負荷",
+                "labels": [
+                  "W2",
+                  "W4",
+                  "W6",
+                  "W8",
+                  "W12"
+                ],
+                "positive": [
+                  8,
+                  16,
+                  24,
+                  32,
+                  40
+                ],
+                "negative": [
+                  -10,
+                  -9,
+                  -8,
+                  -7,
+                  -6
+                ],
+                "scale": 52,
+                "note": "削減時間が監視・修正負荷を継続的に上回ることを確認"
+              }
+            },
+            {
+              "id": "insights",
+              "kind": "insight-stack",
+              "role": "secondary",
+              "semanticLayer": "response",
+              "data": {
+                "title": "拡大判断",
+                "items": [
+                  {
+                    "marker": "1",
+                    "title": "効果",
+                    "facts": [
+                      "準備時間50%削減",
+                      "削減効果が4週継続"
+                    ],
+                    "interpretation": "対象業務を隣接領域へ拡大"
+                  },
+                  {
+                    "marker": "2",
+                    "title": "品質・統制",
+                    "facts": [
+                      "重大事故ゼロ",
+                      "根拠付与率98%以上"
+                    ],
+                    "interpretation": "未達時は自律度を下げて改善",
+                    "accent": "red"
+                  },
+                  {
+                    "marker": "3",
+                    "title": "定着",
+                    "facts": [
+                      "週次利用率70%以上",
+                      "現場満足度4.0/5以上"
+                    ],
+                    "interpretation": "教育と運用体制を標準化"
+                  }
+                ]
+              }
+            }
+          ],
+          "integration": {
+            "mode": "shared-markers",
+            "readingOrder": [
+              "bar-trend",
+              "line-trend",
+              "diverging-bars",
+              "insight-stack"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "insight-rail",
+            "chart-grid",
+            "hero-plus-support"
+          ],
+          "selected": "chart-grid",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 10,
+          "usedFacts": 10,
+          "omittedFacts": []
+        }
+      },
+      {
+        "id": "decision-and-next-step",
+        "eyebrow": "AI AGENT ADOPTION PROPOSAL",
+        "pageMarker": "05",
+        "topicTitle": "ご決裁事項と次のアクション",
+        "lead": "90日PoCの実施、対象部門の責任者任命、限定データ接続の承認をいただき、2週間の詳細設計へ移行したい。",
+        "source": {
+          "label": "提案用仮説（要ヒアリング・PoCで検証）",
+          "note": "数値は意思決定のたたき台として設定した架空の目標値。実績データではない。"
+        },
+        "composition": {
+          "recipe": "roadmap-with-execution-lanes",
+          "layoutVariant": "stacked",
+          "components": [
+            {
+              "id": "roadmap",
+              "kind": "milestone-roadmap",
+              "role": "primary",
+              "semanticLayer": "target",
+              "data": {
+                "title": "意思決定からPoC開始までの3ステップ",
+                "milestones": [
+                  {
+                    "label": "Decision 1｜本日",
+                    "title": "PoC実施を承認",
+                    "detail": "営業提案準備を対象に、90日間の価値・品質・統制検証を開始する。"
+                  },
+                  {
+                    "label": "Decision 2｜1週目",
+                    "title": "責任者と対象者を確定",
+                    "detail": "業務責任者、IT、リスク管理、現場チャンピオン、および利用者10–20名を任命する。"
+                  },
+                  {
+                    "label": "Decision 3｜2週目",
+                    "title": "接続と基準値を確定",
+                    "detail": "許可データ、最小権限、承認点、現状時間、評価用代表案件を合意して実装へ進む。"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lanes",
+              "kind": "execution-lanes",
+              "role": "secondary",
+              "semanticLayer": "governance",
+              "data": {
+                "title": "承認事項とオーナー",
+                "rows": [
+                  {
+                    "label": "経営・事業",
+                    "steps": [
+                      "PoC方針を承認",
+                      "KPIと対象者を確定",
+                      "Day 90に拡大判断"
+                    ]
+                  },
+                  {
+                    "label": "IT・リスク",
+                    "content": "接続方式を設計  ｜  権限・ログを審査  ｜  重大事故時の停止権限を保有"
+                  },
+                  {
+                    "label": "現場",
+                    "content": "代表案件を提供  ｜  修正理由を記録  ｜  SOPと教育を共同設計"
+                  }
+                ]
+              }
+            }
+          ],
+          "integration": {
+            "mode": "phase-alignment",
+            "readingOrder": [
+              "milestone-roadmap",
+              "execution-lanes"
+            ]
+          }
+        },
+        "layoutDecision": {
+          "candidates": [
+            "stacked",
+            "matrix",
+            "vertical-spine"
+          ],
+          "selected": "stacked",
+          "rationale": "Selected for content-to-space fit while preserving the same synthetic evidence and semantic structure."
+        },
+        "contentCoverage": {
+          "sourceFacts": 10,
+          "usedFacts": 10,
+          "omittedFacts": []
+        }
+      }
+    ]
+  }
+}
